@@ -1,6 +1,5 @@
 {
-  "updated": "2026-12-20T16:43:14.116727+00:00",
-  "errors": [],
+  "updated": null,
   "offers": [
     {
       "id": "gemini",
@@ -8,7 +7,8 @@
       "category": "Free AI",
       "description": "Check available free API tiers and quotas.",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "status": "Directory — verify current terms"
+      "status": "Directory — verify current terms",
+      "image": "https://www.google.com/s2/favicons?domain=ai.google.dev&sz=128"
     },
     {
       "id": "hf",
@@ -16,7 +16,8 @@
       "category": "Free AI",
       "description": "Community AI demos; usage limits vary.",
       "url": "https://huggingface.co/spaces",
-      "status": "Directory — verify current terms"
+      "status": "Directory — verify current terms",
+      "image": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=128"
     },
     {
       "id": "groq",
@@ -24,7 +25,8 @@
       "category": "Free AI",
       "description": "Check developer API limits and pricing.",
       "url": "https://console.groq.com/docs/rate-limits",
-      "status": "Directory — verify current terms"
+      "status": "Directory — verify current terms",
+      "image": "https://www.google.com/s2/favicons?domain=groq.com&sz=128"
     },
     {
       "id": "epic",
@@ -32,7 +34,8 @@
       "category": "Free games",
       "description": "Official rotating free games page.",
       "url": "https://store.epicgames.com/en-US/free-games",
-      "status": "Check official page"
+      "status": "Check official page",
+      "image": "https://www.google.com/s2/favicons?domain=store.epicgames.com&sz=128"
     },
     {
       "id": "cloud",
@@ -40,7 +43,8 @@
       "category": "Free services",
       "description": "Benefits for eligible students.",
       "url": "https://education.github.com/pack",
-      "status": "Eligibility required"
+      "status": "Eligibility required",
+      "image": "https://www.google.com/s2/favicons?domain=education.github.com&sz=128"
     },
     {
       "id": "muse",
@@ -48,7 +52,8 @@
       "category": "Referral",
       "description": "Reported 1B token reward; official link and terms not yet verified.",
       "url": "",
-      "status": "Unverified — do not rely on reward"
+      "status": "Unverified — do not rely on reward",
+      "image": "https://www.google.com/s2/favicons?domain=muse.ai&sz=128"
     }
   ]
 }
