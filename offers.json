@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:27:10.553652+00:00",
+  "updated": "2026-12-27T03:12:57.280448+00:00",
   "errors": [],
   "offers": [
     {
@@ -36,10 +36,62 @@
       "id": "epic",
       "title": "Epic Games free games",
       "category": "Free games",
-      "description": "Official rotating free games page.",
+      "description": "Official rotating free PC & mobile games page.",
       "url": "https://store.epicgames.com/en-US/free-games",
       "status": "Check official page",
+      "platform": "PC · Mobile",
+      "devices": [
+        "PC",
+        "iOS",
+        "Android"
+      ],
       "image": "https://www.google.com/s2/favicons?domain=store.epicgames.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "epic-mobile",
+      "title": "Epic Games Mobile",
+      "category": "Mobile apps",
+      "description": "Weekly free games on Android globally and on iPhone in supported regions.",
+      "url": "https://store.epicgames.com/mobile",
+      "status": "Check official mobile app",
+      "platform": "iOS · Android",
+      "devices": [
+        "iOS",
+        "Android"
+      ],
+      "kind": "directory",
+      "image": "https://www.google.com/s2/favicons?domain=store.epicgames.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "apple-games-in",
+      "title": "App Store Games (India)",
+      "category": "Mobile apps",
+      "description": "Official iPhone App Store games, featured events, and limited-time offers.",
+      "url": "https://apps.apple.com/in/iphone/games",
+      "status": "Official store — iPhone",
+      "platform": "iPhone (iOS)",
+      "devices": [
+        "iOS"
+      ],
+      "kind": "directory",
+      "image": "https://www.google.com/s2/favicons?domain=apps.apple.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "play-games-in",
+      "title": "Google Play Games",
+      "category": "Mobile apps",
+      "description": "Official Android Play Store games, offers, and rotating promotions.",
+      "url": "https://play.google.com/store/games",
+      "status": "Official store — Android",
+      "platform": "Android",
+      "devices": [
+        "Android"
+      ],
+      "kind": "directory",
+      "image": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
       "image_kind": "logo"
     },
     {
@@ -61,34 +113,107 @@
       "status": "Unverified — do not rely on reward"
     },
     {
-      "id": "epic-free-deathloop",
-      "title": "DEATHLOOP",
+      "id": "qc-blinkit",
+      "title": "Blinkit",
+      "category": "Same-day",
+      "description": "10-minute delivery store. Live cart discounts vary by pincode — check clearance & deal zones.",
+      "url": "https://blinkit.com/",
+      "status": "Official app — check pincode",
+      "platform": "Blinkit",
+      "kind": "directory",
+      "image": "https://www.google.com/s2/favicons?domain=blinkit.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "qc-zepto",
+      "title": "Zepto",
+      "category": "Same-day",
+      "description": "Minutes delivery store. Check Super Saver & pincode-specific heavy discounts.",
+      "url": "https://www.zepto.com/",
+      "status": "Official app — check pincode",
+      "platform": "Zepto",
+      "kind": "directory",
+      "image": "https://www.google.com/s2/favicons?domain=zepto.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "qc-instamart",
+      "title": "Swiggy Instamart",
+      "category": "Same-day",
+      "description": "Quick grocery, snacks, beauty & home essentials. Check app-only sale banners by location.",
+      "url": "https://www.swiggy.com/instamart",
+      "status": "Official app — check pincode",
+      "platform": "Instamart",
+      "kind": "directory",
+      "image": "https://www.google.com/s2/favicons?domain=swiggy.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "qc-flipkart-minutes",
+      "title": "Flipkart Minutes",
+      "category": "Same-day",
+      "description": "Hyperlocal minutes delivery for groceries, essentials & electronics. Prices vary by pincode.",
+      "url": "https://www.flipkart.com/flipkart-minutes-store?marketplace=HYPERLOCAL",
+      "status": "Official app — check pincode",
+      "platform": "Flipkart Minutes",
+      "kind": "directory",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "qc-bigbasket",
+      "title": "BigBasket (bbnow)",
+      "category": "Same-day",
+      "description": "Express bbnow & slot-based grocery deals. Verify pincode stock and member offers.",
+      "url": "https://www.bigbasket.com/",
+      "status": "Official app — check pincode",
+      "platform": "BigBasket",
+      "kind": "directory",
+      "image": "https://www.google.com/s2/favicons?domain=bigbasket.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "qc-amazon-fresh",
+      "title": "Amazon Fresh / Now",
+      "category": "Same-day",
+      "description": "Same-day & express groceries with Prime & bank offers in serviceable pincodes.",
+      "url": "https://www.amazon.in/fresh",
+      "status": "Official app — check pincode",
+      "platform": "Amazon Fresh",
+      "kind": "directory",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "qc-jiomart",
+      "title": "JioMart Quick",
+      "category": "Same-day",
+      "description": "Quick grocery & household deals from Reliance Retail; verify delivery slots by pincode.",
+      "url": "https://www.jiomart.com/",
+      "status": "Official app — check pincode",
+      "platform": "JioMart",
+      "kind": "directory",
+      "image": "https://www.google.com/s2/favicons?domain=jiomart.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "epic-free-unbeatable-e0ea49",
+      "title": "UNBEATABLE",
       "category": "Free games",
-      "description": "Are you ready to brake the loop? Score DEATHLOOP for free on Epic Games Store! DEATHLOOP is a popular first person shooter from Arkane Lyon, the studio behind Dishonored.",
-      "url": "https://store.epicgames.com/en-US/p/deathloop",
+      "description": "Music is illegal in UNBEATABLE and it's free on the Epic Games Store for 24 hours. You play as Beat on the run with her band hitting notes in rhythm battles and exploring a hand-drawn anime-style…",
+      "url": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49",
       "status": "Free on Epic Games",
       "source": "Epic Games Store",
       "platform": "PC · Epic Games Store",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
-      "ends_at": "2026-12-26T16:00:00+00:00",
-      "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+      "ends_at": "2026-12-27T16:00:00+00:00",
+      "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
       "image_kind": "art",
-      "worth": "$59.99"
-    },
-    {
-      "id": "game-gp-3432",
-      "title": "Saga of the Moon Priestess",
-      "category": "Free games",
-      "description": "Download Saga of the Moon Priestess for free via Itch.io! Saga of the Moon Priestess is a 2d retro top-down adventure game inspired by 16-bit classics.",
-      "url": "https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway",
-      "status": "Active giveaway",
-      "source": "GamerPower",
-      "price_label": "Free",
-      "platform": "PC · Itch.io · DRM-Free",
-      "worth": "$5.99",
-      "ends_at": "2026-12-25T23:59:00+00:00",
-      "image": "https://www.gamerpower.com/offers/1b/694d5a27e244c.jpg",
-      "image_kind": "art"
+      "worth": "$27.99",
+      "offer_type": "Game"
     },
     {
       "id": "game-gp-3910",
@@ -98,7 +223,11 @@
       "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · GOG",
       "worth": "$19.99",
       "ends_at": "2026-12-28T23:59:00+00:00",
@@ -114,11 +243,15 @@
       "status": "Feed reported free",
       "source": "CheapShark",
       "platform": "PC · Epic Games Store",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
       "worth": "$9.99",
       "image": "https://cdn1.epicgames.com/spt-assets/c23df622f73f46e1bbb20bd5e9bfe734/the-seven-enchantments-12dk5.png",
       "image_kind": "art",
-      "ends_at": "2026-12-29T23:59:00+00:00"
+      "ends_at": "2026-12-29T23:59:00+00:00",
+      "offer_type": "Game"
     },
     {
       "id": "game-cs-25-327966",
@@ -129,21 +262,31 @@
       "status": "Feed reported free",
       "source": "CheapShark",
       "platform": "PC · Epic Games Store",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
       "worth": "$4.99",
       "image": "https://cdn1.epicgames.com/spt-assets/e28462dbf32e4750b6e0682e49435c2c/bunnyhop-ls3fy.jpg",
       "image_kind": "art",
-      "ends_at": "2026-12-31T23:59:00+00:00"
+      "ends_at": "2026-12-31T23:59:00+00:00",
+      "offer_type": "Game"
     },
     {
       "id": "game-gp-3909",
       "title": "Calico",
-      "category": "Free games",
+      "category": "Mobile apps",
       "description": "Calico is a cozy day-in-the-life sim about rebuilding a cat café. It's free on the Epic Games Store mobile app this week, so claim it before the offer ends. Decorate the café, fill it with cute…",
       "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC",
+        "iOS",
+        "Android"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "Epic Games Store · Android · iOS",
       "worth": "$11.99",
       "ends_at": "2026-12-31T23:59:00+00:00",
@@ -158,7 +301,11 @@
       "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io · DRM-Free",
       "worth": "$5.99",
       "ends_at": "2026-12-31T23:59:00+00:00",
@@ -173,7 +320,11 @@
       "url": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io · DRM-Free",
       "worth": "$3.99",
       "ends_at": "2026-12-31T23:59:00+00:00",
@@ -188,7 +339,11 @@
       "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io",
       "worth": "$6.99",
       "ends_at": "2026-12-31T23:59:00+00:00",
@@ -203,7 +358,11 @@
       "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io · DRM-Free",
       "worth": "$6.99",
       "ends_at": "2026-12-31T23:59:59+00:00",
@@ -218,7 +377,11 @@
       "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io",
       "worth": "$3.50",
       "ends_at": "2027-01-01T23:59:00+00:00",
@@ -233,7 +396,11 @@
       "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io · DRM-Free",
       "worth": "$1.99",
       "ends_at": "2027-01-01T23:59:00+00:00",
@@ -248,7 +415,11 @@
       "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io · DRM-Free",
       "worth": "$3.00",
       "ends_at": "2027-01-01T23:59:00+00:00",
@@ -263,7 +434,11 @@
       "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io · DRM-Free",
       "worth": "$1.99",
       "ends_at": "2027-01-01T23:59:00+00:00",
@@ -278,7 +453,11 @@
       "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io · DRM-Free",
       "worth": "$2.99",
       "ends_at": "2027-01-01T23:59:00+00:00",
@@ -294,11 +473,15 @@
       "status": "Feed reported free",
       "source": "CheapShark",
       "platform": "PC · Epic Games Store",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
       "worth": "$2.99",
       "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
       "image_kind": "art",
-      "ends_at": "2027-01-02T23:59:00+00:00"
+      "ends_at": "2027-01-02T23:59:00+00:00",
+      "offer_type": "Game"
     },
     {
       "id": "game-cs-25-334564",
@@ -309,11 +492,15 @@
       "status": "Feed reported free",
       "source": "CheapShark",
       "platform": "PC · Epic Games Store",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
       "worth": "$6.99",
       "image": "https://cdn1.epicgames.com/spt-assets/d7fd6e5b2a3d47afb250e5ae7028105e/courier-of-the-dead-19k5w.png",
       "image_kind": "art",
-      "ends_at": "2027-01-03T23:59:00+00:00"
+      "ends_at": "2027-01-03T23:59:00+00:00",
+      "offer_type": "Game"
     },
     {
       "id": "game-gp-3911",
@@ -323,7 +510,11 @@
       "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io",
       "worth": "$3.14",
       "ends_at": "2027-01-05T23:59:00+00:00",
@@ -338,7 +529,11 @@
       "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io",
       "worth": "$5.00",
       "ends_at": "2027-01-05T23:59:00+00:00",
@@ -353,7 +548,11 @@
       "url": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io · DRM-Free",
       "worth": "$2.99",
       "ends_at": "2027-01-05T23:59:00+00:00",
@@ -368,7 +567,11 @@
       "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io",
       "worth": "$1.99",
       "ends_at": "2027-01-05T23:59:00+00:00",
@@ -383,7 +586,11 @@
       "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io · DRM-Free",
       "worth": "$4.99",
       "ends_at": "2027-01-05T23:59:59+00:00",
@@ -398,7 +605,11 @@
       "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io · DRM-Free",
       "worth": "$2.99",
       "ends_at": "2027-01-05T23:59:59+00:00",
@@ -414,11 +625,15 @@
       "status": "Feed reported free",
       "source": "CheapShark",
       "platform": "PC · Epic Games Store",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
       "worth": "$4.99",
       "image": "https://cdn1.epicgames.com/spt-assets/9659ffacb4dd49aa8b8a3c53be68a6fc/pinlody-sy7sw.jpg",
       "image_kind": "art",
-      "ends_at": "2027-01-09T23:59:00+00:00"
+      "ends_at": "2027-01-09T23:59:00+00:00",
+      "offer_type": "Game"
     },
     {
       "id": "game-cs-25-334544",
@@ -429,11 +644,15 @@
       "status": "Feed reported free",
       "source": "CheapShark",
       "platform": "PC · Epic Games Store",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
       "worth": "$4.99",
       "image": "https://cdn1.epicgames.com/spt-assets/4b4d027289464943a73640029c3a2423/wondering-heart-1q1ft.jpg",
       "image_kind": "art",
-      "ends_at": "2027-01-09T23:59:00+00:00"
+      "ends_at": "2027-01-09T23:59:00+00:00",
+      "offer_type": "Game"
     },
     {
       "id": "game-gp-3340",
@@ -443,10 +662,33 @@
       "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · DRM-Free",
       "worth": "$4.99",
       "image": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
+      "image_kind": "art"
+    },
+    {
+      "id": "game-gp-3592",
+      "title": "Arknights: Endfield Gift Pack",
+      "category": "Mobile apps",
+      "description": "Claim your free Arknights: Endfield Gift Pack Key and unlock 5,000 T-Creds and 10 Intermediate Combat Records. Please note that 5 ARP (Arena Rewards Points) are required to claim this key.",
+      "url": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
+      "status": "Key giveaway",
+      "source": "GamerPower",
+      "devices": [
+        "PC",
+        "iOS",
+        "Android"
+      ],
+      "price_label": "Free",
+      "offer_type": "DLC",
+      "platform": "PC · Playstation 5 · Android · iOS",
+      "image": "https://www.gamerpower.com/offers/1b/69e2571643f8d.jpg",
       "image_kind": "art"
     },
     {
@@ -457,7 +699,11 @@
       "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · DRM-Free",
       "worth": "$29.99",
       "image": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg",
@@ -471,7 +717,11 @@
       "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · DRM-Free",
       "worth": "$29.99",
       "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
@@ -485,10 +735,33 @@
       "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Itch.io · DRM-Free",
       "worth": "$2.00",
       "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
+      "image_kind": "art"
+    },
+    {
+      "id": "game-gp-3293",
+      "title": "DungeonLoot: Open Beta Has Arrived!",
+      "category": "Mobile apps",
+      "description": "The GamerPower team is on a quest to bring more loot to gamers, so we created DungeonLoot. The idea is something like Amazon Prime Gaming, but completely free. No subscriptions or costs, just a…",
+      "url": "https://www.gamerpower.com/open/dungeonloot-open-beta-has-arrived",
+      "status": "Free early access",
+      "source": "GamerPower",
+      "devices": [
+        "PC",
+        "iOS",
+        "Android"
+      ],
+      "price_label": "Free",
+      "offer_type": "Early Access",
+      "platform": "PC · Steam · Epic Games Store · Playstation 5 · Xbox Series X|S · Nintendo Switch · Android · iOS",
+      "image": "https://www.gamerpower.com/offers/1b/68d2ea0b968f7.jpg",
       "image_kind": "art"
     },
     {
@@ -499,7 +772,11 @@
       "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
       "status": "Key giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · Steam",
       "worth": "$9.99",
       "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
@@ -513,10 +790,50 @@
       "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · DRM-Free",
       "worth": "$6.99",
       "image": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
+      "image_kind": "art"
+    },
+    {
+      "id": "game-gp-157",
+      "title": "Free Bomb Bots Arena Gift Pack Keys",
+      "category": "Mobile apps",
+      "description": "Claim your Bomb Bots Arena exclusive gift pack key and unlock in-game items for Bomb Bots Arena (on PC, Android and iOS)! Each pack key includes a head, body and a hat! *Please note these are not…",
+      "url": "https://www.gamerpower.com/open/free-bomb-bots-arena-gift-pack-keys",
+      "status": "Free dlc",
+      "source": "GamerPower",
+      "devices": [
+        "PC",
+        "iOS",
+        "Android"
+      ],
+      "price_label": "Free",
+      "offer_type": "DLC",
+      "platform": "PC · Steam · Android · iOS",
+      "image": "https://www.gamerpower.com/offers/1b/5ef306bae0876.jpg",
+      "image_kind": "art"
+    },
+    {
+      "id": "game-gp-1531",
+      "title": "GamerPower Mobile App",
+      "category": "Mobile apps",
+      "description": "The GamerPower Team is pleased to announce the beta launch of the GamerPower App, a new mobile app available via the Google Play store and App Store. We are trying to build something really special…",
+      "url": "https://www.gamerpower.com/open/gamerpower-mobile-app",
+      "status": "Free early access",
+      "source": "GamerPower",
+      "devices": [
+        "Android"
+      ],
+      "price_label": "Free",
+      "offer_type": "Early Access",
+      "platform": "Android",
+      "image": "https://www.gamerpower.com/offers/1b/62a1e473e31f0.jpg",
       "image_kind": "art"
     },
     {
@@ -527,10 +844,33 @@
       "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC",
       "worth": "$24.99",
       "image": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
+      "image_kind": "art"
+    },
+    {
+      "id": "game-gp-3582",
+      "title": "Idle Champions Lae'zel",
+      "category": "Mobile apps",
+      "description": "Claim your free Idle Champions Lae'zel Key and unlock the Champion Lae'zel and Three Gold Lae'zel Chests. Please note this DLC giveaway requires the base game and 5 ARP to claim a key. Fortunately…",
+      "url": "https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway",
+      "status": "Key giveaway",
+      "source": "GamerPower",
+      "devices": [
+        "PC",
+        "iOS",
+        "Android"
+      ],
+      "price_label": "Free",
+      "offer_type": "DLC",
+      "platform": "PC · Playstation 5 · Xbox Series X|S · Playstation 4 · Xbox One · Android · iOS",
+      "image": "https://www.gamerpower.com/offers/1b/69e10f2ba97f6.jpg",
       "image_kind": "art"
     },
     {
@@ -541,10 +881,71 @@
       "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · DRM-Free",
       "worth": "$29.99",
       "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
+      "image_kind": "art"
+    },
+    {
+      "id": "game-gp-1890",
+      "title": "Minecraft: Peace Builders (DLC)",
+      "category": "Mobile apps",
+      "description": "Claim your Minecraft: Peace Builders (DLC) for free and join an adventure to build and protect peace around the globe.",
+      "url": "https://www.gamerpower.com/open/minecraft-peace-builders-dlc",
+      "status": "Free dlc",
+      "source": "GamerPower",
+      "devices": [
+        "PC",
+        "iOS",
+        "Android"
+      ],
+      "price_label": "Free",
+      "offer_type": "DLC",
+      "platform": "PC · Playstation 4 · Xbox One · Nintendo Switch · Android · iOS",
+      "image": "https://www.gamerpower.com/offers/1b/6314ca8c5a9d0.jpg",
+      "image_kind": "art"
+    },
+    {
+      "id": "game-gp-1130",
+      "title": "Minecraft: Seaside Story (DLC)",
+      "category": "Mobile apps",
+      "description": "Claim your free Minecraft: Seaside Story (DLC) and go fishing, customize your boat, upgrade the island and discover amazing creatures in brand new ocean biomes!",
+      "url": "https://www.gamerpower.com/open/minecraft-seaside-story-dlc",
+      "status": "Free dlc",
+      "source": "GamerPower",
+      "devices": [
+        "PC",
+        "iOS",
+        "Android"
+      ],
+      "price_label": "Free",
+      "offer_type": "DLC",
+      "platform": "PC · Playstation 4 · Xbox One · Nintendo Switch · Android · iOS",
+      "image": "https://www.gamerpower.com/offers/1b/614a17f235f9b.jpg",
+      "image_kind": "art"
+    },
+    {
+      "id": "game-gp-1106",
+      "title": "Minecraft: Vibrant Adventurers Volume 1, 2 and 3",
+      "category": "Mobile apps",
+      "description": "Grab the The Vibrant Adventurers Volume 1, 2 and 3 for Minecraft. All links below.",
+      "url": "https://www.gamerpower.com/open/minecraft-vibrant-adventurers-volume-1-2-and-3",
+      "status": "Free dlc",
+      "source": "GamerPower",
+      "devices": [
+        "PC",
+        "iOS",
+        "Android"
+      ],
+      "price_label": "Free",
+      "offer_type": "DLC",
+      "platform": "PC · Playstation 4 · Nintendo Switch · Xbox 360 · Android · iOS",
+      "image": "https://www.gamerpower.com/offers/1b/613f603d68c91.jpg",
       "image_kind": "art"
     },
     {
@@ -555,7 +956,11 @@
       "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · DRM-Free",
       "worth": "$4.99",
       "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
@@ -569,7 +974,11 @@
       "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "PC · DRM-Free",
       "worth": "$0.99",
       "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
@@ -583,7 +992,11 @@
       "url": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway",
       "status": "Active giveaway",
       "source": "GamerPower",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
+      "offer_type": "Game",
       "platform": "VR",
       "worth": "$1.99",
       "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
@@ -598,10 +1011,1635 @@
       "status": "Feed reported free",
       "source": "CheapShark",
       "platform": "PC · Epic Games Store",
+      "devices": [
+        "PC"
+      ],
       "price_label": "Free",
       "worth": "$5.99",
       "image": "https://cdn1.epicgames.com/offer/58eb386001624553a5c2c6fdd9b47fd5/EGS_TrainSimWorld7MetrolinkHolidayTrainPack_DovetailGames_DLC_S2_1200x1600-731889299e8045eea823973a6de48cca",
       "image_kind": "art"
+    },
+    {
+      "id": "game-gp-3789",
+      "title": "Warframe Igaro Syandana and Ice Colour Picker Pack",
+      "category": "Mobile apps",
+      "description": "Claim your free Warframe Igaro Syandana and Ice Colour Picker Pack Key via Alienware Arena!",
+      "url": "https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway",
+      "status": "Key giveaway",
+      "source": "GamerPower",
+      "devices": [
+        "PC",
+        "iOS",
+        "Android"
+      ],
+      "price_label": "Free",
+      "offer_type": "DLC",
+      "platform": "PC · Playstation 5 · Xbox Series X|S · Playstation 4 · Xbox One · Android · iOS",
+      "image": "https://www.gamerpower.com/offers/1b/6ab4108cdb221.jpg",
+      "image_kind": "art"
+    },
+    {
+      "id": "sd-dm-1drSu5Cq",
+      "title": "Blinkit : Parachute Advansed Cocoa Repair Body Lotion | 400 ml",
+      "category": "Same-day",
+      "description": "81% off. Buy Blinkit : Parachute Advansed Cocoa Repair Body Lotion | 400 ml online in India at an offer price of ₹99. MRP: ₹515, Discount: ₹416. Offer Store: BlinkIt.",
+      "url": "https://www.dealsmagnet.com/deal/parachute-advansed-cocoa-repair-body-lotion-400-ml-1drSu5Cq",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "platform": "Blinkit",
+      "discount_pct": 81,
+      "kind": "deal",
+      "price": 99.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 99.0
+        }
+      ],
+      "original_price": 515.0,
+      "store": "Blinkit",
+      "image": "https://www.google.com/s2/favicons?domain=blinkit.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "sd-dm-1drSw7dN",
+      "title": "Blinkit : Parachute Advansed Aloe Vera Enriched Coconut Hair Oil Gold 5X Aloe Vera | 225ml",
+      "category": "Same-day",
+      "description": "66% off. Buy Blinkit : Parachute Advansed Aloe Vera Enriched Coconut Hair Oil Gold 5X Aloe Vera | 225ml online in India at an offer price of ₹81. MRP: ₹238, Discount: ₹157. Offer Store…",
+      "url": "https://www.dealsmagnet.com/deal/parachute-advansed-aloe-vera-enriched-coconut-hair-1drSw7dN",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "platform": "Blinkit",
+      "discount_pct": 66,
+      "kind": "deal",
+      "price": 81.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 81.0
+        }
+      ],
+      "original_price": 238.0,
+      "store": "Blinkit",
+      "image": "https://www.google.com/s2/favicons?domain=blinkit.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "sd-dm-1drSA5CO",
+      "title": "Blinkit : Parachute Advansed Protein Conditioner (Coconut Milk & Rosemary) 170ml",
+      "category": "Same-day",
+      "description": "65% off. Buy Blinkit : Parachute Advansed Protein Conditioner (Coconut Milk & Rosemary) 170ml online in India at an offer price of ₹99. MRP: ₹285, Discount: ₹186. Offer Store: BlinkIt.",
+      "url": "https://www.dealsmagnet.com/deal/blinkit-parachute-advansed-protein-conditioner-coc-1drSA5CO",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "platform": "Blinkit",
+      "discount_pct": 65,
+      "kind": "deal",
+      "price": 99.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 99.0
+        }
+      ],
+      "original_price": 285.0,
+      "store": "Blinkit",
+      "image": "https://www.google.com/s2/favicons?domain=blinkit.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "sd-dm-1drW873K",
+      "title": "Nestle KitKat Cele-Break Assorted Chocolate Gift Pack | 198 g",
+      "category": "Same-day",
+      "description": "50% off. Buy Nestle KitKat Cele-Break Assorted Chocolate Gift Pack | 198 g online in India at an offer price of ₹125. MRP: ₹250, Discount: ₹125. Offer Store: BlinkIt.",
+      "url": "https://www.dealsmagnet.com/deal/nestle-kitkat-cele-break-assorted-chocolate-gift-p-1drW873K",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "platform": "Blinkit",
+      "discount_pct": 50,
+      "kind": "deal",
+      "price": 125.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 125.0
+        }
+      ],
+      "original_price": 250.0,
+      "store": "Blinkit",
+      "image": "https://www.google.com/s2/favicons?domain=blinkit.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "sd-dm-1ds7Volz",
+      "title": "Swiggy Instamart 2026 Finale Sale Up to 90% OFF",
+      "category": "Same-day",
+      "description": "Know more about Swiggy Instamart 2026 Finale Sale Up to 90% OFF online at Dealsmagnet.",
+      "url": "https://www.dealsmagnet.com/deal/swiggy-instamart-2026-finale-sale-up-to-90-off-1ds7Volz",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "platform": "Instamart",
+      "discount_pct": 90,
+      "kind": "deal",
+      "price_label": "90% OFF",
+      "store": "Instamart",
+      "image": "https://www.google.com/s2/favicons?domain=swiggy.com&sz=128",
+      "image_kind": "logo"
+    },
+    {
+      "id": "shop-dm-1dseo4WI",
+      "title": "[Loot for Free] Cocosutra Drinking Chocolate Mix | 4 Flavors | Swiss Vanilla, Mocha, Caramel and Hazelnut | Hot or Cold | 20 Single-Serve Sachets…",
+      "category": "Shopping",
+      "description": "100% off. Buy [Loot for Free] Cocosutra Drinking Chocolate Mix | 4 Flavors | Swiss Vanilla, Mocha, Caramel and Hazelnut | Hot or Cold | 20 Single-Serve Sachets (20g Each) | Gluten Free |…",
+      "url": "https://www.dealsmagnet.com/deal/cocosutra-drinking-chocolate-mix-4-flavors-swiss-v-1dseo4WI",
+      "status": "Updated 27th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 100,
+      "price": 0.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 0.0
+        }
+      ],
+      "original_price": 700.0
+    },
+    {
+      "id": "shop-dm-1drN359b",
+      "title": "DIY Crafts 12, Auto Door Clip Trim Car Trim Removal Tool Kit (12)",
+      "category": "Shopping",
+      "description": "98% off. Buy DIY Crafts 12, Auto Door Clip Trim Car Trim Removal Tool Kit (12) online in India at an offer price of ₹215. MRP: ₹9995, Discount: ₹9780. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/diy-crafts-12-auto-door-clip-trim-car-trim-removal-1drN359b",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 98,
+      "price": 215.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 215.0
+        }
+      ],
+      "original_price": 9995.0
+    },
+    {
+      "id": "shop-dm-1drV9b16",
+      "title": "Lucky Jewellery Gold Plated Multi Color Tika Earring Necklace Combo Kundan Jewellery Set",
+      "category": "Shopping",
+      "description": "97% off. Buy Lucky Jewellery Gold Plated Multi Color Tika Earring Necklace Combo Kundan Jewellery Set online in India at an offer price of ₹247. MRP: ₹7572, Discount: ₹7325. Offer Store…",
+      "url": "https://www.dealsmagnet.com/deal/lucky-jewellery-gold-plated-multi-color-tika-earri-1drV9b16",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 97,
+      "price": 247.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 247.0
+        }
+      ],
+      "original_price": 7572.0
+    },
+    {
+      "id": "shop-dm-1ds8I8Tu",
+      "title": "DIY Crafts 5 Pcs Slide Buckles (5 Pcs Slide Buckles, Gold)",
+      "category": "Shopping",
+      "description": "96% off. Buy DIY Crafts 5 Pcs Slide Buckles (5 Pcs Slide Buckles, Gold) online in India at an offer price of ₹44. MRP: ₹995, Discount: ₹951. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/diy-crafts-5-pcs-slide-buckles-5-pcs-slide-buckles-1ds8I8Tu",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 96,
+      "price": 44.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 44.0
+        }
+      ],
+      "original_price": 995.0
+    },
+    {
+      "id": "shop-dm-1dsdRkIq",
+      "title": "Embox Universal Charger Adapter 224+ Countries Support Travel Adapter (White- Pack of 2)",
+      "category": "Shopping",
+      "description": "95% off. Buy Embox Universal Charger Adapter 224+ Countries Support Travel Adapter (White- Pack of 2) online in India at an offer price of ₹196. MRP: ₹3999, Discount: ₹3803. Offer Store…",
+      "url": "https://www.dealsmagnet.com/deal/embox-universal-charger-adapter-224-countries-supp-1dsdRkIq",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 95,
+      "price": 196.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 196.0
+        }
+      ],
+      "original_price": 3999.0
+    },
+    {
+      "id": "shop-dm-1drVQ1wj",
+      "title": "GADGETS WRAP Wall Decals Lovely Dog Cat Veterinary Nursery Vinyl Wall Stickers",
+      "category": "Shopping",
+      "description": "94% off. Buy GADGETS WRAP Wall Decals Lovely Dog Cat Veterinary Nursery Vinyl Wall Stickers online in India at an offer price of ₹59. MRP: ₹1001, Discount: ₹942. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/gadgets-wrap-wall-decals-lovely-dog-cat-veterinary-1drVQ1wj",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 94,
+      "price": 59.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 59.0
+        }
+      ],
+      "original_price": 1001.0
+    },
+    {
+      "id": "shop-dm-1ds0c72N",
+      "title": "Karaddi Slip on Sandals for Woman | Flats Women Stylish | Mules for Womens Sandals Flats | Mule for Women Stylish Flat Sandal | Flat Fashion Sandal",
+      "category": "Shopping",
+      "description": "94% off. Buy Karaddi Slip on Sandals for Woman | Flats Women Stylish | Mules for Womens Sandals Flats | Mule for Women Stylish Flat Sandal | Flat Fashion Sandal online in India at an offer…",
+      "url": "https://www.dealsmagnet.com/deal/karaddi-slip-on-sandals-for-woman-flats-women-styl-1ds0c72N",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 94,
+      "price": 213.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 213.0
+        }
+      ],
+      "original_price": 3599.0
+    },
+    {
+      "id": "shop-dm-1ds8LBs0",
+      "title": "DIY Crafts Design No # 5, Combo Set, Electric Power Tools Drill Rotary Tool 140 Pcs Accessories DIY Tools for DIY Wo (Design No # 5, Combo Set)",
+      "category": "Shopping",
+      "description": "94% off. Buy DIY Crafts Design No # 5, Combo Set, Electric Power Tools Drill Rotary Tool 140 Pcs Accessories DIY Tools for DIY Wo (Design No # 5, Combo Set) online in India at an offer…",
+      "url": "https://www.dealsmagnet.com/deal/diy-crafts-design-no-5-combo-set-electric-power-to-1ds8LBs0",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 94,
+      "price": 1293.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 1293.0
+        }
+      ],
+      "original_price": 21105.0
+    },
+    {
+      "id": "shop-dm-1drMXag9",
+      "title": "Robustt Double Sided Tape (Pack of 5) 3m x 3 Cm",
+      "category": "Shopping",
+      "description": "91% off. Buy Robustt Double Sided Tape (Pack of 5) 3m x 3 Cm online in India at an offer price of ₹131. MRP: ₹1499, Discount: ₹1368. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/robustt-double-sided-tape-pack-of-5-3m-x-3-cm-1drMXag9",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 91,
+      "price": 131.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 131.0
+        }
+      ],
+      "original_price": 1499.0
+    },
+    {
+      "id": "shop-dm-1drWVh7o",
+      "title": "Subtotal Men's Ankle Sports Socks for Daily Use, Pack of 1",
+      "category": "Shopping",
+      "description": "90% off. Buy Subtotal Men's Ankle Sports Socks for Daily Use, Pack of 1 online in India at an offer price of ₹20. MRP: ₹199, Discount: ₹179. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/subtotal-mens-ankle-sports-socks-for-daily-use-pac-1drWVh7o",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 90,
+      "price": 20.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 20.0
+        }
+      ],
+      "original_price": 199.0
+    },
+    {
+      "id": "shop-dm-1ds9t5JC",
+      "title": "Grandbiker Winglet 2.0 for Bajaj RS 200 (Color- Black) (Material-ABS)",
+      "category": "Shopping",
+      "description": "90% off. Buy Grandbiker Winglet 2.0 for Bajaj RS 200 (Color- Black) (Material-ABS) online in India at an offer price of ₹95. MRP: ₹999, Discount: ₹904. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/grandbiker-winglet-2-0-for-bajaj-rs-200-color-blac-1ds9t5JC",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 90,
+      "price": 95.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 95.0
+        }
+      ],
+      "original_price": 999.0
+    },
+    {
+      "id": "shop-dm-1drVlpxT",
+      "title": "Anish Handicraft Macrame Wall Hanging Shelf Macrame Cotton Floating Shelf Boho Plant Hanger (0 inch X 0 inch, White)",
+      "category": "Shopping",
+      "description": "90% off. Buy Anish Handicraft Macrame Wall Hanging Shelf Macrame Cotton Floating Shelf Boho Plant Hanger (0 inch X 0 inch, White) online in India at an offer price of ₹155. MRP: ₹1500…",
+      "url": "https://www.dealsmagnet.com/deal/anish-handicraft-macrame-wall-hanging-shelf-macram-1drVlpxT",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 90,
+      "price": 155.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 155.0
+        }
+      ],
+      "original_price": 1500.0
+    },
+    {
+      "id": "shop-dm-1drVkmhc",
+      "title": "Clicky GOLD LEAF SHELF ART WOODEN LASER CUT ART Pack of 4 (8 inch X 6 inch, Gold)",
+      "category": "Shopping",
+      "description": "90% off. Buy Clicky GOLD LEAF SHELF ART WOODEN LASER CUT ART Pack of 4 (8 inch X 6 inch, Gold) online in India at an offer price of ₹156. MRP: ₹1599, Discount: ₹1443. Offer Store: Flipkart.",
+      "url": "https://www.dealsmagnet.com/deal/clicky-gold-leaf-shelf-art-wooden-laser-cut-art-pa-1drVkmhc",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 90,
+      "price": 156.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 156.0
+        }
+      ],
+      "original_price": 1599.0
+    },
+    {
+      "id": "shop-dm-1ds5UcUr",
+      "title": "Galaxy Home Decor Digital Floral Printed Polyester Curtains for Window 5 Feet, Pack of 1, Grey (Grey, 5 Feet (1Pc))",
+      "category": "Shopping",
+      "description": "90% off. Buy Galaxy Home Decor Digital Floral Printed Polyester Curtains for Window 5 Feet, Pack of 1, Grey (Grey, 5 Feet (1Pc)) online in India at an offer price of ₹199. MRP: ₹1999…",
+      "url": "https://www.dealsmagnet.com/deal/galaxy-home-decor-digital-floral-printed-polyester-1ds5UcUr",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 90,
+      "price": 199.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 199.0
+        }
+      ],
+      "original_price": 1999.0
+    },
+    {
+      "id": "shop-dm-1drXJ8sg",
+      "title": "GLOTY Digital Tally Counter, 5-Digit LCD Finger Ring Clicker with Quick Reset Button,Manual Handheld Counter for Mantra Jaap,Chanting,Cricket…",
+      "category": "Shopping",
+      "description": "89% off. Buy GLOTY Digital Tally Counter, 5-Digit LCD Finger Ring Clicker with Quick Reset Button,Manual Handheld Counter for Mantra Jaap,Chanting,Cricket Umpire, Gym Reps, Counting &…",
+      "url": "https://www.dealsmagnet.com/deal/gloty-digital-tally-counter-5-digit-lcd-finger-rin-1drXJ8sg",
+      "status": "Updated 25th…",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 89,
+      "price": 33.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 33.0
+        }
+      ],
+      "original_price": 299.0
+    },
+    {
+      "id": "shop-dm-1drVadlG",
+      "title": "shashank elegent wooden designer square islamic wall hanging (Multicolor)",
+      "category": "Shopping",
+      "description": "89% off. Buy shashank elegent wooden designer square islamic wall hanging (Multicolor) online in India at an offer price of ₹88. MRP: ₹799, Discount: ₹711. Offer Store: Flipkart.",
+      "url": "https://www.dealsmagnet.com/deal/shashank-elegent-wooden-designer-square-islamic-wa-1drVadlG",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 89,
+      "price": 88.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 88.0
+        }
+      ],
+      "original_price": 799.0
+    },
+    {
+      "id": "shop-dm-1ds4v56q",
+      "title": "Montessori Geometric Shape Stacker Toy for Kids 3+ Years",
+      "category": "Shopping",
+      "description": "89% off. Buy Montessori Geometric Shape Stacker Toy for Kids 3+ Years online in India at an offer price of ₹112. MRP: ₹999, Discount: ₹887. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/montessori-geometric-shape-stacker-toy-for-kids-3--1ds4v56q",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 89,
+      "price": 112.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 112.0
+        }
+      ],
+      "original_price": 999.0
+    },
+    {
+      "id": "shop-dm-1drSm99v",
+      "title": "Jambuwala Enterprise My Happy House Big Size Building Blocks for Kids, 33 Pcs (27 Large Pieces & 6 Opening Windows), Interlocking Educational…",
+      "category": "Shopping",
+      "description": "89% off. Buy Jambuwala Enterprise My Happy House Big Size Building Blocks for Kids, 33 Pcs (27 Large Pieces & 6 Opening Windows), Interlocking Educational Construction Toy Set, Boys &…",
+      "url": "https://www.dealsmagnet.com/deal/jambuwala-enterprise-my-happy-house-big-size-build-1drSm99v",
+      "status": "Updated 25th…",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 89,
+      "price": 215.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 215.0
+        }
+      ],
+      "original_price": 1999.0
+    },
+    {
+      "id": "shop-dm-1drMXnHk",
+      "title": "Stuffique Polyester Floral Print Grommet Curtains 7 feet Long Set of 2, Maroon",
+      "category": "Shopping",
+      "description": "89% off. Buy Stuffique Polyester Floral Print Grommet Curtains 7 feet Long Set of 2, Maroon online in India at an offer price of ₹222. MRP: ₹1999, Discount: ₹1777. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/stuffique-polyester-floral-print-grommet-curtains--1drMXnHk",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 89,
+      "price": 222.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 222.0
+        }
+      ],
+      "original_price": 1999.0
+    },
+    {
+      "id": "shop-dm-1ds9N5Pu",
+      "title": "KAILESTA Bloom With Grace Printed Cotton Canvas Tote Bag With Zipper Pouch For Women",
+      "category": "Shopping",
+      "description": "88% off. Buy KAILESTA Bloom With Grace Printed Cotton Canvas Tote Bag With Zipper Pouch For Women online in India at an offer price of ₹99. MRP: ₹799, Discount: ₹700. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/kailesta-bloom-with-grace-printed-cotton-canvas-to-1ds9N5Pu",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 88,
+      "price": 99.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 99.0
+        }
+      ],
+      "original_price": 799.0
+    },
+    {
+      "id": "shop-dm-1ds8lnvz",
+      "title": "LITTLE NINJA Cotton Half Sleeves Beach Theme Printed Coordinating Tee & Shorts Set - Green & Black",
+      "category": "Shopping",
+      "description": "88% off. Buy LITTLE NINJA Cotton Half Sleeves Beach Theme Printed Coordinating Tee & Shorts Set - Green & Black online in India at an offer price of ₹118. MRP: ₹999, Discount: ₹881. Offer…",
+      "url": "https://www.dealsmagnet.com/deal/little-ninja-cotton-half-sleeves-beach-theme-print-1ds8lnvz",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 88,
+      "price": 118.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 118.0
+        }
+      ],
+      "original_price": 999.0
+    },
+    {
+      "id": "shop-dm-1drMYkB9",
+      "title": "Enthopia Case Cover - Vegan Leather Sleeve and Organiser Pouch - Grey",
+      "category": "Shopping",
+      "description": "88% off. Buy Enthopia Case Cover - Vegan Leather Sleeve and Organiser Pouch - Grey online in India at an offer price of ₹249. MRP: ₹1999, Discount: ₹1750. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/enthopia-case-cover-vegan-leather-sleeve-and-organ-1drMYkB9",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 88,
+      "price": 249.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 249.0
+        }
+      ],
+      "original_price": 1999.0
+    },
+    {
+      "id": "shop-dm-1drUOiID",
+      "title": "Axen 45 L Hand Duffel Bag - STYLISH TRAVEL DUFFEL LUGGAGE BAG",
+      "category": "Shopping",
+      "description": "88% off. Buy Axen 45 L Hand Duffel Bag - STYLISH TRAVEL DUFFEL LUGGAGE BAG online in India at an offer price of ₹280. MRP: ₹2299, Discount: ₹2019. Offer Store: Flipkart.",
+      "url": "https://www.dealsmagnet.com/deal/axen-45-l-hand-duffel-bag-stylish-travel-duffel-lu-1drUOiID",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 88,
+      "price": 280.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 280.0
+        }
+      ],
+      "original_price": 2299.0
+    },
+    {
+      "id": "shop-dm-1drQfi9N",
+      "title": "AILKIN DarkWoof 2500W/240V Extension Board with 3 Universal Sockets, 2 USB and Type C Fast Charging Ports [6 Months Warranty]",
+      "category": "Shopping",
+      "description": "88% off. Buy AILKIN DarkWoof 2500W/240V Extension Board with 3 Universal Sockets, 2 USB and Type C Fast Charging Ports [6 Months Warranty] online in India at an offer price of ₹497. MRP…",
+      "url": "https://www.dealsmagnet.com/deal/ailkin-darkwoof-2500w240v-extension-board-with-3-u-1drQfi9N",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 88,
+      "price": 497.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 497.0
+        }
+      ],
+      "original_price": 3999.0
+    },
+    {
+      "id": "shop-dm-1drVpkxk",
+      "title": "Bean Bag Chair Cover | Size: 3XL | Color: Lavender Maroon",
+      "category": "Shopping",
+      "description": "88% off. Buy Bean Bag Chair Cover | Size: 3XL | Color: Lavender Maroon online in India at an offer price of ₹607. MRP: ₹4999, Discount: ₹4392. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/bean-bag-chair-cover-size-3xl-color-lavender-maroo-1drVpkxk",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 88,
+      "price": 607.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 607.0
+        }
+      ],
+      "original_price": 4999.0
+    },
+    {
+      "id": "shop-dm-1drWJbdd",
+      "title": "MVMT Analog Watch - For Men 28000235-D",
+      "category": "Shopping",
+      "description": "88% off. Buy MVMT Analog Watch - For Men 28000235-D online in India at an offer price of ₹2332. MRP: ₹19999, Discount: ₹17667. Offer Store: Flipkart.",
+      "url": "https://www.dealsmagnet.com/deal/mvmt-analog-watch-for-men-28000235-d-1drWJbdd",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 88,
+      "price": 2332.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 2332.0
+        }
+      ],
+      "original_price": 19999.0
+    },
+    {
+      "id": "shop-dm-1ds7fOj0",
+      "title": "Cutting Board 31 x 22 cm for Kitchen | Wooden Chopping Board for Vegetables, Fruits & Meat | Eco-Friendly, Knife Friendly, Durable & Easy to Clean |…",
+      "category": "Shopping",
+      "description": "87% off. Buy Cutting Board 31 x 22 cm for Kitchen | Wooden Chopping Board for Vegetables, Fruits & Meat | Eco-Friendly, Knife Friendly, Durable & Easy to Clean | Smooth Hygienic Surface…",
+      "url": "https://www.dealsmagnet.com/deal/cutting-board-31-x-22-cm-for-kitchen-wooden-choppi-1ds7fOj0",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 87,
+      "price": 99.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 99.0
+        }
+      ],
+      "original_price": 749.0
+    },
+    {
+      "id": "shop-dm-1drQ6cFc",
+      "title": "Feastables MrBeast Feastable Peanut Butter & Milk Chocolate Bar Each 35g (Pack Of 2)",
+      "category": "Shopping",
+      "description": "87% off. Buy Feastables MrBeast Feastable Peanut Butter & Milk Chocolate Bar Each 35g (Pack Of 2) online in India at an offer price of ₹199. MRP: ₹1499, Discount: ₹1300. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/feastables-mrbeast-feastable-peanut-butter-amp-mil-1drQ6cFc",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 87,
+      "price": 199.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 199.0
+        }
+      ],
+      "original_price": 1499.0
+    },
+    {
+      "id": "shop-dm-1drWP1Ll",
+      "title": "Tinyplay Table Tennis Trainer for Kids, Indoor Ping Pong Rebound Set",
+      "category": "Shopping",
+      "description": "87% off. Buy Tinyplay Table Tennis Trainer for Kids, Indoor Ping Pong Rebound Set online in India at an offer price of ₹252. MRP: ₹1999, Discount: ₹1747. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/table-tennis-trainer-for-kids-indoor-ping-pong-reb-1drWP1Ll",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 87,
+      "price": 252.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 252.0
+        }
+      ],
+      "original_price": 1999.0
+    },
+    {
+      "id": "shop-dm-1drMWoOD",
+      "title": "ALTON TSL18070, Single Lever Sink Mixer, Chrome",
+      "category": "Shopping",
+      "description": "87% off. Buy ALTON TSL18070, Single Lever Sink Mixer, Chrome online in India at an offer price of ₹1363. MRP: ₹10900, Discount: ₹9537. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/alton-tsl18070-single-lever-sink-mixer-chrome-1drMWoOD",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 87,
+      "price": 1363.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 1363.0
+        }
+      ],
+      "original_price": 10900.0
+    },
+    {
+      "id": "shop-dm-1drVH3UI",
+      "title": "Grahak Trend Sun Flame 12 Square Silver With 20 Butterfly | Pack of 57 (Silver, Golden)",
+      "category": "Shopping",
+      "description": "86% off. Buy Grahak Trend Sun Flame 12 Square Silver With 20 Butterfly | Pack of 57 (Silver, Golden) online in India at an offer price of ₹143. MRP: ₹989, Discount: ₹846. Offer Store…",
+      "url": "https://www.dealsmagnet.com/deal/grahak-trend-sun-flame-12-square-silver-with-20-bu-1drVH3UI",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 86,
+      "price": 143.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 143.0
+        }
+      ],
+      "original_price": 989.0
+    },
+    {
+      "id": "shop-dm-1ds603BN",
+      "title": "Impakto Swirl Breeze Black Slipper for Women",
+      "category": "Shopping",
+      "description": "86% off. Buy Impakto Swirl Breeze Black Slipper for Women online in India at an offer price of ₹172. MRP: ₹1199, Discount: ₹1027. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/impakto-swirl-breeze-black-slipper-for-women-1ds603BN",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 86,
+      "price": 172.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 172.0
+        }
+      ],
+      "original_price": 1199.0
+    },
+    {
+      "id": "shop-dm-1ds6ZbLq",
+      "title": "R S WOOD WORLD Wooden Corner Wall Shelf(Brown Finish)",
+      "category": "Shopping",
+      "description": "85% off. Buy R S WOOD WORLD Wooden Corner Wall Shelf(Brown Finish) online in India at an offer price of ₹29. MRP: ₹199, Discount: ₹170. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/r-s-wood-world-wooden-corner-wall-shelfbrown-finis-1ds6ZbLq",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 85,
+      "price": 29.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 29.0
+        }
+      ],
+      "original_price": 199.0
+    },
+    {
+      "id": "shop-dm-1drVP2LW",
+      "title": "GLUN® Pack of 3 Cute Print Baby bibs Different Colour Toddler 8-36 Months",
+      "category": "Shopping",
+      "description": "85% off. Buy GLUN® Pack of 3 Cute Print Baby bibs Different Colour Toddler 8-36 Months online in India at an offer price of ₹74. MRP: ₹499, Discount: ₹425. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/glun-pack-of-3-cute-print-baby-bibs-different-colo-1drVP2LW",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 85,
+      "price": 74.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 74.0
+        }
+      ],
+      "original_price": 499.0
+    },
+    {
+      "id": "shop-dm-1drVmged",
+      "title": "Brazilian Wall Mount Mobile Stand/Multi Purpose Stand with Hole for Phone Charging (White)",
+      "category": "Shopping",
+      "description": "85% off. Buy Brazilian Wall Mount Mobile Stand/Multi Purpose Stand with Hole for Phone Charging (White) online in India at an offer price of ₹76. MRP: ₹499, Discount: ₹423. Offer Store…",
+      "url": "https://www.dealsmagnet.com/deal/brazilian-wall-mount-mobile-standmulti-purpose-sta-1drVmged",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 85,
+      "price": 76.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 76.0
+        }
+      ],
+      "original_price": 499.0
+    },
+    {
+      "id": "shop-dm-1drUU5io",
+      "title": "Food Grade Stainless Steel Cutting Board for Kitchen",
+      "category": "Shopping",
+      "description": "85% off. Buy Food Grade Stainless Steel Cutting Board for Kitchen online in India at an offer price of ₹215. MRP: ₹1399, Discount: ₹1184. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/food-grade-stainless-steel-cutting-board-for-kitch-1drUU5io",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 85,
+      "price": 215.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 215.0
+        }
+      ],
+      "original_price": 1399.0
+    },
+    {
+      "id": "shop-dm-1drSx7V7",
+      "title": "SHIVHANDICRAFT Flower Design Light Pink Color Double Bed HDPE - High Density Poly Ethylene Washable Adults Mosquito Net (Light Pink, Bed Box)",
+      "category": "Shopping",
+      "description": "85% off. Buy SHIVHANDICRAFT Flower Design Light Pink Color Double Bed HDPE - High Density Poly Ethylene Washable Adults Mosquito Net (Light Pink, Bed Box) online in India at an offer price…",
+      "url": "https://www.dealsmagnet.com/deal/shivhandicraft-flower-design-light-pink-color-doub-1drSx7V7",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 85,
+      "price": 219.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 219.0
+        }
+      ],
+      "original_price": 1499.0
+    },
+    {
+      "id": "shop-dm-1drVdgqs",
+      "title": "Avant Mens Maximus Sneaker",
+      "category": "Shopping",
+      "description": "85% off. Buy Avant Mens Maximus Sneaker online in India at an offer price of ₹273. MRP: ₹1799, Discount: ₹1526. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/avant-mens-maximus-sneaker-1drVdgqs",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 85,
+      "price": 273.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 273.0
+        }
+      ],
+      "original_price": 1799.0
+    },
+    {
+      "id": "shop-dm-1dsanlrW",
+      "title": "Build to Last Men Synthetic Slip-On Casual Shoes | Lightweight and Comfortable Footwear, Office, Travel and Stylish Everyday",
+      "category": "Shopping",
+      "description": "85% off. Buy Build to Last Men Synthetic Slip-On Casual Shoes | Lightweight and Comfortable Footwear, Office, Travel and Stylish Everyday online in India at an offer price of ₹616. MRP…",
+      "url": "https://www.dealsmagnet.com/deal/build-to-last-men-synthetic-slip-on-casual-shoes-l-1dsanlrW",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 85,
+      "price": 616.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 616.0
+        }
+      ],
+      "original_price": 3999.0
+    },
+    {
+      "id": "shop-dm-1drPWkm3",
+      "title": "Red Tape Sneakers for Men in Black White | Lifestyle",
+      "category": "Shopping",
+      "description": "85% off. Buy Red Tape Sneakers for Men in Black White | Lifestyle online in India at an offer price of ₹1331. MRP: ₹8599, Discount: ₹7268. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/red-tape-sneakers-for-men-in-black-white-lifestyle-1drPWkm3",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 85,
+      "price": 1331.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 1331.0
+        }
+      ],
+      "original_price": 8599.0
+    },
+    {
+      "id": "shop-dm-1drZO7Dg",
+      "title": "Kyari Plant Growth Booster for Speedy Growth 3 in 1 Liquid Fertilzer kit (30 ML)",
+      "category": "Shopping",
+      "description": "84% off. Buy Kyari Plant Growth Booster for Speedy Growth 3 in 1 Liquid Fertilzer kit (30 ML) online in India at an offer price of ₹87. MRP: ₹525, Discount: ₹438. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/kyari-plant-growth-booster-for-speedy-growth-3-in--1drZO7Dg",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 84,
+      "price": 87.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 87.0
+        }
+      ],
+      "original_price": 525.0
+    },
+    {
+      "id": "shop-dm-1drVlbZ1",
+      "title": "KARNI ART Colorful Tribal Wall Art Set MDF Decorative Hanging Living Bedroom Home Decor Pack of 5 (4 inch X 12 inch, Multicolor)",
+      "category": "Shopping",
+      "description": "84% off. Buy KARNI ART Colorful Tribal Wall Art Set MDF Decorative Hanging Living Bedroom Home Decor Pack of 5 (4 inch X 12 inch, Multicolor) online in India at an offer price of ₹113…",
+      "url": "https://www.dealsmagnet.com/deal/karni-art-colorful-tribal-wall-art-set-mdf-decorat-1drVlbZ1",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 84,
+      "price": 113.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 113.0
+        }
+      ],
+      "original_price": 699.0
+    },
+    {
+      "id": "shop-dm-1ds4A8kP",
+      "title": "Dry Fruit Storage Container Set With Handle, Plastic Storage Container (250 ML) (Multicolor)",
+      "category": "Shopping",
+      "description": "84% off. Buy Dry Fruit Storage Container Set With Handle, Plastic Storage Container (250 ML) (Multicolor) online in India at an offer price of ₹246. MRP: ₹1499, Discount: ₹1253. Offer…",
+      "url": "https://www.dealsmagnet.com/deal/dry-fruit-storage-container-set-with-handle-plasti-1ds4A8kP",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 84,
+      "price": 246.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 246.0
+        }
+      ],
+      "original_price": 1499.0
+    },
+    {
+      "id": "shop-dm-1ds8168s",
+      "title": "Bagsy Malone Tote Bag Set of 2-HAC0022",
+      "category": "Shopping",
+      "description": "84% off. Buy Bagsy Malone Tote Bag Set of 2-HAC0022 online in India at an offer price of ₹636. MRP: ₹3999, Discount: ₹3363. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/bagsy-malone-tote-bag-set-of-2-hac0022-1ds8168s",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 84,
+      "price": 636.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 636.0
+        }
+      ],
+      "original_price": 3999.0
+    },
+    {
+      "id": "shop-dm-1ds9rjFr",
+      "title": "Salpido Wired USB Optical Mouse",
+      "category": "Shopping",
+      "description": "83% off. Buy Salpido Wired USB Optical Mouse online in India at an offer price of ₹86. MRP: ₹499, Discount: ₹413. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/salpido-wired-usb-optical-mouse-1ds9rjFr",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 83,
+      "price": 86.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 86.0
+        }
+      ],
+      "original_price": 499.0
+    },
+    {
+      "id": "shop-dm-1drMQbSk",
+      "title": "Wildcraft Trek Rucksack| 45L| Black| Adventure Bag| Trekking Backpack| Travel bag| Strong Sturdy and Comfortable",
+      "category": "Shopping",
+      "description": "83% off. Buy Wildcraft Trek Rucksack| 45L| Black| Adventure Bag| Trekking Backpack| Travel bag| Strong Sturdy and Comfortable online in India at an offer price of ₹608. MRP: ₹3549…",
+      "url": "https://www.dealsmagnet.com/deal/wildcraft-trek-rucksack-45l-black-adventure-bag-tr-1drMQbSk",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 83,
+      "price": 608.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 608.0
+        }
+      ],
+      "original_price": 3549.0
+    },
+    {
+      "id": "shop-dm-1ds9i3nF",
+      "title": "Protoner vinyl kettle bell (2 kg Pink)",
+      "category": "Shopping",
+      "description": "83% off. Buy Protoner vinyl kettle bell (2 kg Pink) online in India at an offer price of ₹699. MRP: ₹3999, Discount: ₹3300. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/protoner-vinyl-kettle-bell-2-kg-pink-1ds9i3nF",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 83,
+      "price": 699.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 699.0
+        }
+      ],
+      "original_price": 3999.0
+    },
+    {
+      "id": "shop-dm-1ds7ap5C",
+      "title": "French Connection Men's Analog Watch Black Strap-FCN00041D",
+      "category": "Shopping",
+      "description": "83% off. Buy French Connection Men's Analog Watch Black Strap-FCN00041D online in India at an offer price of ₹1449. MRP: ₹8450, Discount: ₹7001. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/french-connection-mens-analog-watch-black-strap-fc-1ds7ap5C",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 83,
+      "price": 1449.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 1449.0
+        }
+      ],
+      "original_price": 8450.0
+    },
+    {
+      "id": "shop-dm-1drSqbtW",
+      "title": "GADGETS WRAP Printed Vinyl Decal Sticker Skin for Sony PlayStation 5 PS5 Controller Only - Kylo ren in Star Wars",
+      "category": "Shopping",
+      "description": "82% off. Buy GADGETS WRAP Printed Vinyl Decal Sticker Skin for Sony PlayStation 5 PS5 Controller Only - Kylo ren in Star Wars online in India at an offer price of ₹91. MRP: ₹499, Discount…",
+      "url": "https://www.dealsmagnet.com/deal/gadgets-wrap-printed-vinyl-decal-sticker-skin-for--1drSqbtW",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 82,
+      "price": 91.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 91.0
+        }
+      ],
+      "original_price": 499.0
+    },
+    {
+      "id": "shop-dm-1drU1iJw",
+      "title": "ATOM A121 Digital Kitchen Weight Scale | 10Kg | 1g Precision | Backlit LCD",
+      "category": "Shopping",
+      "description": "82% off. Buy ATOM A121 Digital Kitchen Weight Scale | 10Kg | 1g Precision | Backlit LCD online in India at an offer price of ₹125. MRP: ₹709, Discount: ₹584. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/atom-a121-digital-kitchen-weight-scale-10kg-1g-pre-1drU1iJw",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 82,
+      "price": 125.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 125.0
+        }
+      ],
+      "original_price": 709.0
+    },
+    {
+      "id": "shop-dm-1drUI1gO",
+      "title": "Unnati times Square wall hanging Wall Shelf (Number of Shelves - 4) Pack of 4 (20 cm X 20 cm, Brown)",
+      "category": "Shopping",
+      "description": "82% off. Buy Unnati times Square wall hanging Wall Shelf (Number of Shelves - 4) Pack of 4 (20 cm X 20 cm, Brown) online in India at an offer price of ₹127. MRP: ₹699, Discount: ₹572…",
+      "url": "https://www.dealsmagnet.com/deal/unnati-times-square-wall-hanging-wall-shelf-number-1drUI1gO",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 82,
+      "price": 127.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 127.0
+        }
+      ],
+      "original_price": 699.0
+    },
+    {
+      "id": "shop-dm-1ds3Uex7",
+      "title": "Negi Play Blocks Number Train Set|Multicolor",
+      "category": "Shopping",
+      "description": "82% off. Buy Negi Play Blocks Number Train Set|Multicolor online in India at an offer price of ₹173. MRP: ₹949, Discount: ₹776. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/negi-play-blocks-number-train-setmulticolor-1ds3Uex7",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 82,
+      "price": 173.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 173.0
+        }
+      ],
+      "original_price": 949.0
+    },
+    {
+      "id": "shop-dm-1drMLkCx",
+      "title": "Triangle Bathroom Storage Rack Punch, Free Installation & 10KG Capacity Plastic Design for Restroom, Toilet, Towel Organization Three, Layer, Black…",
+      "category": "Shopping",
+      "description": "82% off. Buy Triangle Bathroom Storage Rack Punch, Free Installation & 10KG Capacity Plastic Design for Restroom, Toilet, Towel Organization Three, Layer, Black Finish Elegant Finish…",
+      "url": "https://www.dealsmagnet.com/deal/triangle-bathroom-storage-rack-punch-free-installa-1drMLkCx",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 82,
+      "price": 204.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 204.0
+        }
+      ],
+      "original_price": 1105.0
+    },
+    {
+      "id": "shop-dm-1dsa5jDD",
+      "title": "Polyvinyl Chloride Dog Car Seat Covers, Waterproof Scratch Proof Nonslip Pet Back Cover, Travel Hammock With Anchors For Cars Trucks Suv, Boot…",
+      "category": "Shopping",
+      "description": "82% off. Buy Polyvinyl Chloride Dog Car Seat Covers, Waterproof Scratch Proof Nonslip Pet Back Cover, Travel Hammock With Anchors For Cars Trucks Suv, Boot Liner, Black online in India at…",
+      "url": "https://www.dealsmagnet.com/deal/polyvinyl-chloride-dog-car-seat-covers-waterproof--1dsa5jDD",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 82,
+      "price": 729.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 729.0
+        }
+      ],
+      "original_price": 3999.0
+    },
+    {
+      "id": "shop-dm-1drUUcBK",
+      "title": "LEE COOPER Quartz Analog Watch - For Men LC08150.351",
+      "category": "Shopping",
+      "description": "82% off. Buy LEE COOPER Quartz Analog Watch - For Men LC08150.351 online in India at an offer price of ₹4058. MRP: ₹22050, Discount: ₹17992. Offer Store: Flipkart.",
+      "url": "https://www.dealsmagnet.com/deal/lee-cooper-quartz-analog-watch-for-men-lc08150-351-1drUUcBK",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 82,
+      "price": 4058.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 4058.0
+        }
+      ],
+      "original_price": 22050.0
+    },
+    {
+      "id": "shop-dm-1drUupz0",
+      "title": "SB 45W PPS Charger with 1m USB C to C Cable, PD 3.0 Fast Charging Adapter Compatible",
+      "category": "Shopping",
+      "description": "81% off. Buy SB 45W PPS Charger with 1m USB C to C Cable, PD 3.0 Fast Charging Adapter Compatible online in India at an offer price of ₹474. MRP: ₹2499, Discount: ₹2025. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/sb-45w-pps-charger-with-1m-usb-c-to-c-cable-pd-3-0-1drUupz0",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 81,
+      "price": 474.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 474.0
+        }
+      ],
+      "original_price": 2499.0
+    },
+    {
+      "id": "shop-dm-1ds8nlFj",
+      "title": "Milton Smart Black Stainless Steel Spill Proof Water Bottle - 880ml",
+      "category": "Shopping",
+      "description": "81% off. Buy Milton Smart Black Stainless Steel Spill Proof Water Bottle - 880ml online in India at an offer price of ₹499. MRP: ₹2578, Discount: ₹2079. Offer Store: Myntra.",
+      "url": "https://www.dealsmagnet.com/deal/milton-smart-black-stainless-steel-spill-proof-wat-1ds8nlFj",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Myntra",
+      "store": "Myntra",
+      "image": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 81,
+      "price": 499.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 499.0
+        }
+      ],
+      "original_price": 2578.0
+    },
+    {
+      "id": "shop-dm-1dsaYdAr",
+      "title": "a4 Sticker Notes",
+      "category": "Shopping",
+      "description": "80% off. Buy a4 Sticker Notes online in India at an offer price of ₹2. MRP: ₹10, Discount: ₹8. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/a4-sticker-notes-1dsaYdAr",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 80,
+      "price": 2.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 2.0
+        }
+      ],
+      "original_price": 10.0
+    },
+    {
+      "id": "shop-dm-1ds9J8Em",
+      "title": "Cadbury Dairy Milk Fruit & Nut,100 Grams",
+      "category": "Shopping",
+      "description": "80% off. Buy Cadbury Dairy Milk Fruit & Nut,100 Grams online in India at an offer price of ₹99. MRP: ₹499, Discount: ₹400. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/cadbury-dairy-milk-fruit-nut100-grams-1ds9J8Em",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 80,
+      "price": 99.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 99.0
+        }
+      ],
+      "original_price": 499.0
+    },
+    {
+      "id": "shop-dm-1drWP2GB",
+      "title": "Aristo Storewell102 Plastic Storage Container- 500 ML (4 pcs Set) (9.2(D) x 10.5cm)",
+      "category": "Shopping",
+      "description": "80% off. Buy Aristo Storewell102 Plastic Storage Container- 500 ML (4 pcs Set) (9.2(D) x 10.5cm) online in India at an offer price of ₹164. MRP: ₹824, Discount: ₹660. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/aristo-storewell102-plastic-storage-container-500--1drWP2GB",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 80,
+      "price": 164.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 164.0
+        }
+      ],
+      "original_price": 824.0
+    },
+    {
+      "id": "shop-dm-1ds5Thk0",
+      "title": "Hindflame Black Flair 2200W Infrared Cooktop, ISI Certified with Steel Grill Rack",
+      "category": "Shopping",
+      "description": "79% off. Buy Hindflame Black Flair 2200W Infrared Cooktop, ISI Certified with Steel Grill Rack online in India at an offer price of ₹1576. MRP: ₹7499, Discount: ₹5923. Offer Store: Myntra.",
+      "url": "https://www.dealsmagnet.com/deal/hindflame-black-flair-2200w-infrared-cooktop-isi-c-1ds5Thk0",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Myntra",
+      "store": "Myntra",
+      "image": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 79,
+      "price": 1576.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 1576.0
+        }
+      ],
+      "original_price": 7499.0
+    },
+    {
+      "id": "shop-dm-1ds5TbcL",
+      "title": "Hindflame Black Micro Crystal Plate Button Induction Cooktop - 2000W",
+      "category": "Shopping",
+      "description": "78% off. Buy Hindflame Black Micro Crystal Plate Button Induction Cooktop - 2000W online in India at an offer price of ₹1108. MRP: ₹4999, Discount: ₹3891. Offer Store: Myntra.",
+      "url": "https://www.dealsmagnet.com/deal/hindflame-black-micro-crystal-plate-button-inducti-1ds5TbcL",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Myntra",
+      "store": "Myntra",
+      "image": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 78,
+      "price": 1108.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 1108.0
+        }
+      ],
+      "original_price": 4999.0
+    },
+    {
+      "id": "shop-dm-1ds5U5SR",
+      "title": "Hindflame Black & Silver Stainless Steel Touch Panel Induction Cooktop",
+      "category": "Shopping",
+      "description": "75% off. Buy Hindflame Black & Silver Stainless Steel Touch Panel Induction Cooktop online in India at an offer price of ₹1846. MRP: ₹7499, Discount: ₹5653. Offer Store: Myntra.",
+      "url": "https://www.dealsmagnet.com/deal/hindflame-black-silver-stainless-steel-touch-panel-1ds5U5SR",
+      "status": "Updated 26th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Myntra",
+      "store": "Myntra",
+      "image": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 75,
+      "price": 1846.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 1846.0
+        }
+      ],
+      "original_price": 7499.0
+    },
+    {
+      "id": "shop-dm-1drUabNv",
+      "title": "ANI'S Set Of 2 Natural Beetroot Powder With Rose Water",
+      "category": "Shopping",
+      "description": "68% off. Buy ANI'S Set Of 2 Natural Beetroot Powder With Rose Water online in India at an offer price of ₹97. MRP: ₹300, Discount: ₹203. Offer Store: Myntra.",
+      "url": "https://www.dealsmagnet.com/deal/anis-set-of-2-natural-beetroot-powder-with-rose-wa-1drUabNv",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Myntra",
+      "store": "Myntra",
+      "image": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 68,
+      "price": 97.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 97.0
+        }
+      ],
+      "original_price": 300.0
+    },
+    {
+      "id": "shop-dm-1drX0evi",
+      "title": "Himalaya Dark Spot Clearing Turmeric Skin Care Combo - 100ml + 100g + 30ml",
+      "category": "Shopping",
+      "description": "65% off. Buy Himalaya Dark Spot Clearing Turmeric Skin Care Combo - 100ml + 100g + 30ml online in India at an offer price of ₹352. MRP: ₹1008, Discount: ₹656. Offer Store: Myntra.",
+      "url": "https://www.dealsmagnet.com/deal/himalaya-dark-spot-clearing-turmeric-skin-care-com-1drX0evi",
+      "status": "Updated 25th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Myntra",
+      "store": "Myntra",
+      "image": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 65,
+      "price": 352.0,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 352.0
+        }
+      ],
+      "original_price": 1008.0
     }
   ]
 }
