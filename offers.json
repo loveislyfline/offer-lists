@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:25:01.201924+00:00",
+  "updated": "2026-12-30T04:25:20.875744+00:00",
   "errors": [],
   "offers": [
     {
@@ -197,11 +197,11 @@
       "image_kind": "logo"
     },
     {
-      "id": "epic-free-alien-isolation",
-      "title": "Alien: Isolation",
+      "id": "epic-free-the-survivalists-a43bfc",
+      "title": "The Survivalists",
       "category": "Free games",
-      "description": "Epic Games Store is back with another giveaway! Claim Alien: Isolation for free and keep it forever on your Epic Games Store library! Alien: Isolation is a single-player survival horror game…",
-      "url": "https://store.epicgames.com/en-US/p/alien-isolation",
+      "description": "The Survivalists is a co-op survival adventure from the makers of The Escapists, and it's free on the Epic Games Store for 24 hours. Explore a procedurally generated island, build a base, craft…",
+      "url": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc",
       "status": "Free on Epic Games",
       "source": "Epic Games Store",
       "platform": "PC · Epic Games Store",
@@ -209,29 +209,10 @@
         "PC"
       ],
       "price_label": "Free",
-      "ends_at": "2026-12-29T16:00:00+00:00",
-      "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
+      "ends_at": "2026-12-30T16:00:00+00:00",
+      "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
       "image_kind": "art",
-      "worth": "$39.99",
-      "offer_type": "Game"
-    },
-    {
-      "id": "game-cs-25-313839",
-      "title": "The Seven Enchantments",
-      "category": "Free games",
-      "description": "Explore a cursed village today! The Seven Enchantments is free on the Epic Games Store through a special developer giveaway. The Seven Enchantments is a first-person folk horror adventure from…",
-      "url": "https://www.cheapshark.com/redirect?dealID=Hk2BSgpXDEPF41s7mYOvVvIqSj8i4Q34b9%2BQwFfKhwE%3D",
-      "status": "Feed reported free",
-      "source": "CheapShark",
-      "platform": "PC · Epic Games Store",
-      "devices": [
-        "PC"
-      ],
-      "price_label": "Free",
-      "worth": "$9.99",
-      "image": "https://cdn1.epicgames.com/spt-assets/c23df622f73f46e1bbb20bd5e9bfe734/the-seven-enchantments-12dk5.png",
-      "image_kind": "art",
-      "ends_at": "2026-12-29T23:59:00+00:00",
+      "worth": "$24.99",
       "offer_type": "Game"
     },
     {
@@ -1039,35 +1020,20 @@
       "image_kind": "art"
     },
     {
-      "id": "shop-dm-1dseo4WI",
-      "title": "[Loot for Free] Cocosutra Drinking Chocolate Mix | 4 Flavors | Swiss Vanilla, Mocha, Caramel and Hazelnut | Hot or Cold | 20 Single-Serve Sachets…",
-      "category": "Shopping",
-      "description": "100% off. Buy [Loot for Free] Cocosutra Drinking Chocolate Mix | 4 Flavors | Swiss Vanilla, Mocha, Caramel and Hazelnut | Hot or Cold | 20 Single-Serve Sachets (20g Each) | Gluten Free |…",
-      "url": "https://www.dealsmagnet.com/deal/cocosutra-drinking-chocolate-mix-4-flavors-swiss-v-1dseo4WI",
-      "status": "Updated 27th December, 2026",
+      "id": "sd-dm-1dsRt8eE",
+      "title": "Flipkart Minutes Loot : UP TO 98% OFF",
+      "category": "Same-day",
+      "description": "Know more about Flipkart Minutes Loot : UP TO 98% OFF online at Dealsmagnet.",
+      "url": "https://www.dealsmagnet.com/deal/flipkart-minutes-loot-up-to-98-off-1dsRt8eE",
+      "status": "Updated 29th December, 2026",
       "source": "DealsMagnet",
+      "platform": "Flipkart Minutes",
+      "discount_pct": 98,
       "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 100,
-      "price": 0.0,
-      "history": [
-        {
-          "date": "2026-12-27",
-          "price": 0.0
-        },
-        {
-          "date": "2026-12-28",
-          "price": 0.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 0.0
-        }
-      ],
-      "original_price": 700.0
+      "price_label": "98% OFF",
+      "store": "Flipkart Minutes",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo"
     },
     {
       "id": "shop-dm-1dsLXoPW",
@@ -1088,9 +1054,36 @@
         {
           "date": "2026-12-29",
           "price": 49.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 49.0
         }
       ],
       "original_price": 1899.0
+    },
+    {
+      "id": "shop-dm-1dsNzloE",
+      "title": "PHONOKART Slim 15W Slimmest Magnetic Wireless Powerbank | 5000mAh MagSafe Powerbank",
+      "category": "Shopping",
+      "description": "97% off. Buy PHONOKART Slim 15W Slimmest Magnetic Wireless Powerbank | 5000mAh MagSafe Powerbank online in India at an offer price of ₹100. MRP: ₹3999, Discount: ₹3899. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/phonokart-slim-15w-slimmest-magnetic-wireless-powe-1dsNzloE",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 97,
+      "price": 100.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 100.0
+        }
+      ],
+      "original_price": 3999.0
     },
     {
       "id": "shop-dm-1dsCtgLq",
@@ -1110,6 +1103,10 @@
       "history": [
         {
           "date": "2026-12-29",
+          "price": 85.0
+        },
+        {
+          "date": "2026-12-30",
           "price": 85.0
         }
       ],
@@ -1134,6 +1131,33 @@
         {
           "date": "2026-12-29",
           "price": 49.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 49.0
+        }
+      ],
+      "original_price": 999.0
+    },
+    {
+      "id": "shop-dm-1dsO37ws",
+      "title": "Ikea 365+ Plate, White, 27 cm (11 \")",
+      "category": "Shopping",
+      "description": "95% off. Buy Ikea 365+ Plate, White, 27 cm (11 \") online in India at an offer price of ₹50. MRP: ₹999, Discount: ₹949. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/ikea-365-plate-white-27-cm-11-1dsO37ws",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 95,
+      "price": 50.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 50.0
         }
       ],
       "original_price": 999.0
@@ -1157,36 +1181,13 @@
         {
           "date": "2026-12-29",
           "price": 735.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 735.0
         }
       ],
       "original_price": 14400.0
-    },
-    {
-      "id": "shop-dm-1dsov8t4",
-      "title": "Soft Cheese Squishy Crystal Icecube Ball Stress,Ocean Themed Gem-Shaped Sensory Fidget Toy, Soft Squishy Anxiety Relief Ball for Kids & Adults…",
-      "category": "Shopping",
-      "description": "94% off. Buy Soft Cheese Squishy Crystal Icecube Ball Stress,Ocean Themed Gem-Shaped Sensory Fidget Toy, Soft Squishy Anxiety Relief Ball for Kids & Adults, Stretchable Hand Exercise Toy…",
-      "url": "https://www.dealsmagnet.com/deal/soft-cheese-squishy-crystal-icecube-ball-stressoce-1dsov8t4",
-      "status": "Updated 27th…",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 94,
-      "price": 60.0,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "price": 60.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 60.0
-        }
-      ],
-      "original_price": 999.0
     },
     {
       "id": "shop-dm-1dsBAbWm",
@@ -1206,6 +1207,10 @@
       "history": [
         {
           "date": "2026-12-29",
+          "price": 172.0
+        },
+        {
+          "date": "2026-12-30",
           "price": 172.0
         }
       ],
@@ -1230,17 +1235,21 @@
         {
           "date": "2026-12-29",
           "price": 189.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 189.0
         }
       ],
       "original_price": 1999.0
     },
     {
-      "id": "shop-dm-1dslBdho",
-      "title": "Teakwood Hard Shell Business Carryall Backpack with 16-Inch Laptop Compartment",
+      "id": "shop-dm-1dsQ0nmX",
+      "title": "Ductless Mini Split Air Conditioner Unit with Remote | Portable Heating and Cooling Unit for Apartment, Office and Bedroom Use | 8 Hour Timer, Wall…",
       "category": "Shopping",
-      "description": "91% off. Buy Teakwood Hard Shell Business Carryall Backpack with 16-Inch Laptop Compartment online in India at an offer price of ₹499. MRP: ₹5510, Discount: ₹5011. Offer Store: Amazon.",
-      "url": "https://www.dealsmagnet.com/deal/teakwood-hard-shell-business-carryall-backpack-wit-1dslBdho",
-      "status": "Updated 27th December, 2026",
+      "description": "91% off. Buy Ductless Mini Split Air Conditioner Unit with Remote | Portable Heating and Cooling Unit for Apartment, Office and Bedroom Use | 8 Hour Timer, Wall Mount online in India at an…",
+      "url": "https://www.dealsmagnet.com/deal/ductless-mini-split-air-conditioner-unit-with-remo-1dsQ0nmX",
+      "status": "Updated 29th December, 2026",
       "source": "DealsMagnet",
       "kind": "deal",
       "platform": "Amazon",
@@ -1248,45 +1257,14 @@
       "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
       "image_kind": "logo",
       "discount_pct": 91,
-      "price": 499.0,
+      "price": 206.0,
       "history": [
         {
-          "date": "2026-12-28",
-          "price": 499.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 499.0
+          "date": "2026-12-30",
+          "price": 206.0
         }
       ],
-      "original_price": 5510.0
-    },
-    {
-      "id": "shop-dm-1dsona6a",
-      "title": "Sounce Case Silicone Cover, Compatible with Keychain for Oneplus Nord Buds Full Protection Shockproof Case Cover Anti Fall Anti Dust, (Black)",
-      "category": "Shopping",
-      "description": "90% off. Buy Sounce Case Silicone Cover, Compatible with Keychain for Oneplus Nord Buds Full Protection Shockproof Case Cover Anti Fall Anti Dust, (Black) online in India at an offer price…",
-      "url": "https://www.dealsmagnet.com/deal/sounce-case-silicone-cover-compatible-with-keychai-1dsona6a",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 90,
-      "price": 99.0,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "price": 99.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 99.0
-        }
-      ],
-      "original_price": 999.0
+      "original_price": 2199.0
     },
     {
       "id": "shop-dm-1dsJu18a",
@@ -1307,9 +1285,36 @@
         {
           "date": "2026-12-29",
           "price": 99.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 99.0
         }
       ],
       "original_price": 999.0
+    },
+    {
+      "id": "shop-dm-1dsRkbPf",
+      "title": "Kids UV Protection Sports Sunglasses (Combo of 2) – Unbreakable, Polarized Eye Protection for Boys & Girls Age 5-10 – Multicolor, Lightweight &…",
+      "category": "Shopping",
+      "description": "90% off. Buy Kids UV Protection Sports Sunglasses (Combo of 2) – Unbreakable, Polarized Eye Protection for Boys & Girls Age 5-10 – Multicolor, Lightweight & Comfortable for Outdoor Play…",
+      "url": "https://www.dealsmagnet.com/deal/kids-uv-protection-sports-sunglasses-combo-of-2-un-1dsRkbPf",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 90,
+      "price": 99.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 99.0
+        }
+      ],
+      "original_price": 990.0
     },
     {
       "id": "shop-dm-1dsw7g2w",
@@ -1333,6 +1338,10 @@
         },
         {
           "date": "2026-12-29",
+          "price": 129.0
+        },
+        {
+          "date": "2026-12-30",
           "price": 129.0
         }
       ],
@@ -1361,36 +1370,13 @@
         {
           "date": "2026-12-29",
           "price": 157.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 157.0
         }
       ],
       "original_price": 1599.0
-    },
-    {
-      "id": "shop-dm-1dsjIkTl",
-      "title": "DeskFlex 1x1.5 Feet Premium Material Blue Notice Board/ Pin-up Board For Study Room Notice Board (28 cm x 41 cm)",
-      "category": "Shopping",
-      "description": "90% off. Buy DeskFlex 1x1.5 Feet Premium Material Blue Notice Board/ Pin-up Board For Study Room Notice Board (28 cm x 41 cm) online in India at an offer price of ₹238. MRP: ₹2299…",
-      "url": "https://www.dealsmagnet.com/deal/deskflex-1x1-5-feet-premium-material-blue-notice-b-1dsjIkTl",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Flipkart",
-      "store": "Flipkart",
-      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 90,
-      "price": 238.0,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "price": 238.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 238.0
-        }
-      ],
-      "original_price": 2299.0
     },
     {
       "id": "shop-dm-1dsAngum",
@@ -1411,17 +1397,21 @@
         {
           "date": "2026-12-29",
           "price": 502.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 502.0
         }
       ],
       "original_price": 4999.0
     },
     {
-      "id": "shop-dm-1dso3h4P",
-      "title": "Sanjay Chilly Square Wave SS Floor Drain with Pipe Hole Cover Jali 304 Grade Luxurious Bathroom (Golden Series Gypsy Silver 6x6 Inch)",
+      "id": "shop-dm-1dsPahsU",
+      "title": "ELTON Granite Self Adhesive Waterproof Contact Film Wallpaper for Countertops Cupboard Door, Almirah, Fridge, Tabletop, Wall, Floor (16X60 INCH…",
       "category": "Shopping",
-      "description": "89% off. Buy Sanjay Chilly Square Wave SS Floor Drain with Pipe Hole Cover Jali 304 Grade Luxurious Bathroom (Golden Series Gypsy Silver 6x6 Inch) online in India at an offer price of…",
-      "url": "https://www.dealsmagnet.com/deal/sanjay-chilly-square-wave-ss-floor-drain-with-pipe-1dso3h4P",
-      "status": "Updated 27th December, 2026",
+      "description": "89% off. Buy ELTON Granite Self Adhesive Waterproof Contact Film Wallpaper for Countertops Cupboard Door, Almirah, Fridge, Tabletop, Wall, Floor (16X60 INCH, Glossy Gold Granite, EL22222)…",
+      "url": "https://www.dealsmagnet.com/deal/elton-granite-self-adhesive-waterproof-contact-fil-1dsPahsU",
+      "status": "Updated 29th December, 2026",
       "source": "DealsMagnet",
       "kind": "deal",
       "platform": "Amazon",
@@ -1429,18 +1419,60 @@
       "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
       "image_kind": "logo",
       "discount_pct": 89,
-      "price": 126.0,
+      "price": 269.0,
       "history": [
         {
-          "date": "2026-12-28",
-          "price": 126.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 126.0
+          "date": "2026-12-30",
+          "price": 269.0
         }
       ],
-      "original_price": 1199.0
+      "original_price": 2499.0
+    },
+    {
+      "id": "shop-dm-1dsP25MK",
+      "title": "Men's Silver, Watch with Stainless Steel Band | Water-Resistant Analog Dress & Casual Wristwatch",
+      "category": "Shopping",
+      "description": "89% off. Buy Men's Silver, Watch with Stainless Steel Band | Water-Resistant Analog Dress & Casual Wristwatch online in India at an offer price of ₹276. MRP: ₹2599, Discount: ₹2323. Offer…",
+      "url": "https://www.dealsmagnet.com/deal/mens-silver-watch-with-stainless-steel-band-water--1dsP25MK",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 89,
+      "price": 276.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 276.0
+        }
+      ],
+      "original_price": 2599.0
+    },
+    {
+      "id": "shop-dm-1dsP9fkp",
+      "title": "iSTAR Stainless Steel Self Adhesive Round Towel Ring | No Drilling Wall Mounted Bathroom Accessories | Durable Napkin Hand Towel Holder for Kitchen…",
+      "category": "Shopping",
+      "description": "89% off. Buy iSTAR Stainless Steel Self Adhesive Round Towel Ring | No Drilling Wall Mounted Bathroom Accessories | Durable Napkin Hand Towel Holder for Kitchen, Wash Basin, Home and…",
+      "url": "https://www.dealsmagnet.com/deal/istar-stainless-steel-self-adhesive-round-towel-ri-1dsP9fkp",
+      "status": "Live deal",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 89,
+      "price": 436.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 436.0
+        }
+      ],
+      "original_price": 3999.0
     },
     {
       "id": "shop-dm-1dsAJn58",
@@ -1461,17 +1493,21 @@
         {
           "date": "2026-12-29",
           "price": 69.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 69.0
         }
       ],
       "original_price": 579.0
     },
     {
-      "id": "shop-dm-1dsownO1",
-      "title": "Carlington Iconic 2048 Analog Watches for Women with Premium mesh Strap, Scratch-Resistant Dial, and Water-Resistant Body – Elegant Watches for…",
+      "id": "shop-dm-1dsNV3yv",
+      "title": "Amazon Basics Wide Ruled 5x 8 - Inch 50-Sheet Lined Writing Note Pad, White | Yellow | Green | Blue | Pink - Pack of 12",
       "category": "Shopping",
-      "description": "88% off. Buy Carlington Iconic 2048 Analog Watches for Women with Premium mesh Strap, Scratch-Resistant Dial, and Water-Resistant Body – Elegant Watches for Women and Girls online in India…",
-      "url": "https://www.dealsmagnet.com/deal/carlington-iconic-2048-analog-watches-for-women-wi-1dsownO1",
-      "status": "Updated 27th December, 2026",
+      "description": "88% off. Buy Amazon Basics Wide Ruled 5x 8 - Inch 50-Sheet Lined Writing Note Pad, White | Yellow | Green | Blue | Pink - Pack of 12 online in India at an offer price of ₹359. MRP: ₹2999…",
+      "url": "https://www.dealsmagnet.com/deal/amazon-basics-wide-ruled-5x-8-inch-50-sheet-lined--1dsNV3yv",
+      "status": "Updated 29th December, 2026",
       "source": "DealsMagnet",
       "kind": "deal",
       "platform": "Amazon",
@@ -1479,45 +1515,14 @@
       "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
       "image_kind": "logo",
       "discount_pct": 88,
-      "price": 999.0,
+      "price": 359.0,
       "history": [
         {
-          "date": "2026-12-28",
-          "price": 999.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 999.0
+          "date": "2026-12-30",
+          "price": 359.0
         }
       ],
-      "original_price": 7999.0
-    },
-    {
-      "id": "shop-dm-1dsmc3nq",
-      "title": "Fire-Boltt Legacy Nova Smartwatch 1.43” Slim Super AMOLED Display, 466x466 Pixel Always-On Display, Bluetooth Calling",
-      "category": "Shopping",
-      "description": "88% off. Buy Fire-Boltt Legacy Nova Smartwatch 1.43” Slim Super AMOLED Display, 466x466 Pixel Always-On Display, Bluetooth Calling online in India at an offer price of ₹2499. MRP: ₹21000…",
-      "url": "https://www.dealsmagnet.com/deal/fire-boltt-legacy-nova-smartwatch-1-43-slim-super--1dsmc3nq",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 88,
-      "price": 2499.0,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "price": 2499.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 2499.0
-        }
-      ],
-      "original_price": 21000.0
+      "original_price": 2999.0
     },
     {
       "id": "shop-dm-1dsAwjVw",
@@ -1538,36 +1543,13 @@
         {
           "date": "2026-12-29",
           "price": 4099.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 4099.0
         }
       ],
       "original_price": 34999.0
-    },
-    {
-      "id": "shop-dm-1dsk2nY1",
-      "title": "Space Aluminum Bathroom Towel Rack | Wall Mounted Double-Layer Storage Rack with 200kg Load Capacity, 60cm Single Pole, Spray-Painted Finish | Sleek…",
-      "category": "Shopping",
-      "description": "87% off. Buy Space Aluminum Bathroom Towel Rack | Wall Mounted Double-Layer Storage Rack with 200kg Load Capacity, 60cm Single Pole, Spray-Painted Finish | Sleek Grey Bathroom Organizer…",
-      "url": "https://www.dealsmagnet.com/deal/space-aluminum-bathroom-towel-rack-wall-mounted-do-1dsk2nY1",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 87,
-      "price": 145.0,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "price": 145.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 145.0
-        }
-      ],
-      "original_price": 1105.0
     },
     {
       "id": "shop-dm-1dsAR7JZ",
@@ -1588,63 +1570,13 @@
         {
           "date": "2026-12-29",
           "price": 197.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 197.0
         }
       ],
       "original_price": 1499.0
-    },
-    {
-      "id": "shop-dm-1dsmQjJA",
-      "title": "Non-Scratch Dish Wash Cloth [ 15-pcs ] Steel Wire Dishwashing Rags for Wet and Dry Stainless Steel Scrubber Non-Scratch Wire Dishcloth for Washing…",
-      "category": "Shopping",
-      "description": "86% off. Buy Non-Scratch Dish Wash Cloth [ 15-pcs ] Steel Wire Dishwashing Rags for Wet and Dry Stainless Steel Scrubber Non-Scratch Wire Dishcloth for Washing Dishes Sinks Counter online…",
-      "url": "https://www.dealsmagnet.com/deal/non-scratch-dish-wash-cloth-15-pcs-steel-wire-dish-1dsmQjJA",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 86,
-      "price": 55.0,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "price": 55.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 55.0
-        }
-      ],
-      "original_price": 399.0
-    },
-    {
-      "id": "shop-dm-1dsjJfsF",
-      "title": "ZARQITO Colorful wooden puzzle for kids Alphabet and Number pack of 2 (Multicolor)",
-      "category": "Shopping",
-      "description": "86% off. Buy ZARQITO Colorful wooden puzzle for kids Alphabet and Number pack of 2 (Multicolor) online in India at an offer price of ₹136. MRP: ₹999, Discount: ₹863. Offer Store: Flipkart.",
-      "url": "https://www.dealsmagnet.com/deal/zarqito-colorful-wooden-puzzle-for-kids-alphabet-a-1dsjJfsF",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Flipkart",
-      "store": "Flipkart",
-      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 86,
-      "price": 136.0,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "price": 136.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 136.0
-        }
-      ],
-      "original_price": 999.0
     },
     {
       "id": "shop-dm-1dsCy6TQ",
@@ -1665,9 +1597,36 @@
         {
           "date": "2026-12-29",
           "price": 156.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 156.0
         }
       ],
       "original_price": 1139.0
+    },
+    {
+      "id": "shop-dm-1dsZp5dk",
+      "title": "BLEP Fresh Dog Food (Wet) Human Grade, Grain Free | 6.3kg (21 Pack of 300g)",
+      "category": "Shopping",
+      "description": "86% off. Buy BLEP Fresh Dog Food (Wet) Human Grade, Grain Free | 6.3kg (21 Pack of 300g) online in India at an offer price of ₹1274. MRP: ₹9429, Discount: ₹8155. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/blep-fresh-dog-food-wet-human-grade-grain-free-6-3-1dsZp5dk",
+      "status": "Updated 30th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 86,
+      "price": 1274.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 1274.0
+        }
+      ],
+      "original_price": 9429.0
     },
     {
       "id": "shop-dm-1dsyso5C",
@@ -1688,9 +1647,36 @@
         {
           "date": "2026-12-29",
           "price": 6930.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 6930.0
         }
       ],
       "original_price": 49999.0
+    },
+    {
+      "id": "shop-dm-1dsPbiRq",
+      "title": "PunnkFunnk Sound Mini Compact Bluetooth Speaker, HD Stereo Sound, Bluetooth 5.3, 8H Playtime, Lightweight Portable Speaker (Green)",
+      "category": "Shopping",
+      "description": "85% off. Buy PunnkFunnk Sound Mini Compact Bluetooth Speaker, HD Stereo Sound, Bluetooth 5.3, 8H Playtime, Lightweight Portable Speaker (Green) online in India at an offer price of ₹610…",
+      "url": "https://www.dealsmagnet.com/deal/punnkfunnk-sound-mini-compact-bluetooth-speaker-hd-1dsPbiRq",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 85,
+      "price": 610.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 610.0
+        }
+      ],
+      "original_price": 3999.0
     },
     {
       "id": "shop-dm-1dsKiiz0",
@@ -1711,9 +1697,36 @@
         {
           "date": "2026-12-29",
           "price": 1030.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 1030.0
         }
       ],
       "original_price": 6950.0
+    },
+    {
+      "id": "shop-dm-1dsMW1lR",
+      "title": "boAt Wave Astra Neo Smartwatch with Bluetooth Calling (46.4mm HD Display, IP68 Dust, Sweat, Splash Resistance, Active Black Strap)",
+      "category": "Shopping",
+      "description": "85% off. Buy boAt Wave Astra Neo Smartwatch with Bluetooth Calling (46.4mm HD Display, IP68 Dust, Sweat, Splash Resistance, Active Black Strap) online in India at an offer price of ₹1049…",
+      "url": "https://www.dealsmagnet.com/deal/boat-wave-astra-neo-smartwatch-with-bluetooth-call-1dsMW1lR",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Croma",
+      "store": "Croma",
+      "image": "https://www.google.com/s2/favicons?domain=croma.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 85,
+      "price": 1049.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 1049.0
+        }
+      ],
+      "original_price": 6999.0
     },
     {
       "id": "shop-dm-1dsyghkY",
@@ -1733,6 +1746,10 @@
       "history": [
         {
           "date": "2026-12-29",
+          "price": 399.0
+        },
+        {
+          "date": "2026-12-30",
           "price": 399.0
         }
       ],
@@ -1757,17 +1774,21 @@
         {
           "date": "2026-12-29",
           "price": 68.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 68.0
         }
       ],
       "original_price": 399.0
     },
     {
-      "id": "shop-dm-1dslxaT6",
-      "title": "Teakwood Black Unisex Backpack with 15 inch Laptop Compartment & Water Resistance",
+      "id": "shop-dm-1dsO8728",
+      "title": "Bunofeed Classic Peanut Butter, Smooth (Creamy), 500gram",
       "category": "Shopping",
-      "description": "83% off. Buy Teakwood Black Unisex Backpack with 15 inch Laptop Compartment & Water Resistance online in India at an offer price of ₹393. MRP: ₹2249, Discount: ₹1856. Offer Store: Amazon.",
-      "url": "https://www.dealsmagnet.com/deal/teakwood-black-unisex-backpack-with-15-inch-laptop-1dslxaT6",
-      "status": "Updated 27th December, 2026",
+      "description": "83% off. Buy Bunofeed Classic Peanut Butter, Smooth (Creamy), 500gram online in India at an offer price of ₹100. MRP: ₹599, Discount: ₹499. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/bunofeed-classic-peanut-butter-smooth-creamy-500gr-1dsO8728",
+      "status": "Updated 29th December, 2026",
       "source": "DealsMagnet",
       "kind": "deal",
       "platform": "Amazon",
@@ -1775,18 +1796,37 @@
       "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
       "image_kind": "logo",
       "discount_pct": 83,
-      "price": 393.0,
+      "price": 100.0,
       "history": [
         {
-          "date": "2026-12-28",
-          "price": 393.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 393.0
+          "date": "2026-12-30",
+          "price": 100.0
         }
       ],
-      "original_price": 2249.0
+      "original_price": 599.0
+    },
+    {
+      "id": "shop-dm-1dsQ99Pr",
+      "title": "knidaa store Massager Gun for Full Body Pain Relief Rechargeable",
+      "category": "Shopping",
+      "description": "83% off. Buy knidaa store Massager Gun for Full Body Pain Relief Rechargeable online in India at an offer price of ₹500. MRP: ₹3000, Discount: ₹2500. Offer Store: Flipkart.",
+      "url": "https://www.dealsmagnet.com/deal/knidaa-store-massager-gun-for-full-body-pain-relie-1dsQ99Pr",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 83,
+      "price": 500.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 500.0
+        }
+      ],
+      "original_price": 3000.0
     },
     {
       "id": "shop-dm-1dsxLhvu",
@@ -1807,9 +1847,36 @@
         {
           "date": "2026-12-29",
           "price": 519.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 519.0
         }
       ],
       "original_price": 2999.0
+    },
+    {
+      "id": "shop-dm-1dsYLg2s",
+      "title": "French Connection Silver Analog Dial Watch for Women - FCN0110SRGM",
+      "category": "Shopping",
+      "description": "83% off. Buy French Connection Silver Analog Dial Watch for Women - FCN0110SRGM online in India at an offer price of ₹2685. MRP: ₹15995, Discount: ₹13310. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/french-connection-silver-analog-dial-watch-for-wom-1dsYLg2s",
+      "status": "Updated 30th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 83,
+      "price": 2685.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 2685.0
+        }
+      ],
+      "original_price": 15995.0
     },
     {
       "id": "shop-dm-1dsw1iKd",
@@ -1833,6 +1900,10 @@
         },
         {
           "date": "2026-12-29",
+          "price": 250.0
+        },
+        {
+          "date": "2026-12-30",
           "price": 250.0
         }
       ],
@@ -1861,17 +1932,44 @@
         {
           "date": "2026-12-29",
           "price": 517.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 517.0
         }
       ],
       "original_price": 2950.0
     },
     {
-      "id": "shop-dm-1dsoHO20",
-      "title": "Colors Queen Airbrush Foundation with Primer (05 - Classic Ivory, 55ml)",
+      "id": "shop-dm-1dsXhesA",
+      "title": "French Connection Orange Sunray Dial Analog Watch for Women's - FCN089OL",
       "category": "Shopping",
-      "description": "81% off. Buy Colors Queen Airbrush Foundation with Primer (05 - Classic Ivory, 55ml) online in India at an offer price of ₹113. MRP: ₹599, Discount: ₹486. Offer Store: Amazon.",
-      "url": "https://www.dealsmagnet.com/deal/colors-queen-airbrush-foundation-with-primer-05-cl-1dsoHO20",
-      "status": "Updated 27th December, 2026",
+      "description": "82% off. Buy French Connection Orange Sunray Dial Analog Watch for Women's - FCN089OL online in India at an offer price of ₹1009. MRP: ₹5750, Discount: ₹4741. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/french-connection-orange-sunray-dial-analog-watch--1dsXhesA",
+      "status": "Updated 30th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 82,
+      "price": 1009.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 1009.0
+        }
+      ],
+      "original_price": 5750.0
+    },
+    {
+      "id": "shop-dm-1dsPnfRM",
+      "title": "Clay Craft \"Simply The Best Sister Printed Raksha bandhan Mug & Rakhi Gift Set Combo",
+      "category": "Shopping",
+      "description": "81% off. Buy Clay Craft \"Simply The Best Sister Printed Raksha bandhan Mug & Rakhi Gift Set Combo online in India at an offer price of ₹58. MRP: ₹299, Discount: ₹241. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/clay-craft-simply-the-best-sister-printed-raksha-b-1dsPnfRM",
+      "status": "Updated 29th December, 2026",
       "source": "DealsMagnet",
       "kind": "deal",
       "platform": "Amazon",
@@ -1879,18 +1977,37 @@
       "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
       "image_kind": "logo",
       "discount_pct": 81,
-      "price": 113.0,
+      "price": 58.0,
       "history": [
         {
-          "date": "2026-12-28",
-          "price": 113.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 113.0
+          "date": "2026-12-30",
+          "price": 58.0
         }
       ],
-      "original_price": 599.0
+      "original_price": 299.0
+    },
+    {
+      "id": "shop-dm-1dsXAePt",
+      "title": "Home UTSAV 1 Piece Premium Room Floral Darkening Suede Velvet Fabric Semi Sheer Grommet Curtains for Window 5 Feet, Brown",
+      "category": "Shopping",
+      "description": "81% off. Buy Home UTSAV 1 Piece Premium Room Floral Darkening Suede Velvet Fabric Semi Sheer Grommet Curtains for Window 5 Feet, Brown online in India at an offer price of ₹194. MRP: ₹999…",
+      "url": "https://www.dealsmagnet.com/deal/home-utsav-1-piece-premium-room-floral-darkening-s-1dsXAePt",
+      "status": "Updated 30th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 81,
+      "price": 194.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 194.0
+        }
+      ],
+      "original_price": 999.0
     },
     {
       "id": "shop-dm-1dsCnjhv",
@@ -1911,44 +2028,21 @@
         {
           "date": "2026-12-29",
           "price": 199.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 199.0
         }
       ],
       "original_price": 1050.0
     },
     {
-      "id": "shop-dm-1dsmGT10",
-      "title": "Zigzag Corner Wall Shelf Wall Mount Unit Racks and Wall Shelves (Number of Shelves - 5, Brown)",
+      "id": "shop-dm-1dsMQnfT",
+      "title": "Cortina DaisyDuck LED Night Lamp with Daisy Flower Design for Kids (White & Yellow)",
       "category": "Shopping",
-      "description": "81% off. Buy Zigzag Corner Wall Shelf Wall Mount Unit Racks and Wall Shelves (Number of Shelves - 5, Brown) online in India at an offer price of ₹360. MRP: ₹1899, Discount: ₹1539. Offer…",
-      "url": "https://www.dealsmagnet.com/deal/decorestonia-zigzag-corner-wall-shelf-wall-mount-u-1dsmGT10",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Flipkart",
-      "store": "Flipkart",
-      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 81,
-      "price": 360.0,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "price": 360.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 360.0
-        }
-      ],
-      "original_price": 1899.0
-    },
-    {
-      "id": "shop-dm-1dsmS9Up",
-      "title": "Amazon Brand - Jam & Honey Cloud Kitchen Ride-On Toy for Kids | Foot-to-Floor Push Car with Music & Storage | Indoor & Outdoor Ride-On for Boys &…",
-      "category": "Shopping",
-      "description": "81% off. Buy Amazon Brand - Jam & Honey Cloud Kitchen Ride-On Toy for Kids | Foot-to-Floor Push Car with Music & Storage | Indoor & Outdoor Ride-On for Boys & Girls Age 1–3 Years | Durable…",
-      "url": "https://www.dealsmagnet.com/deal/amazon-brand-jam-honey-cloud-kitchen-ride-on-toy-f-1dsmS9Up",
-      "status": "Updated 27th…",
+      "description": "81% off. Buy Cortina DaisyDuck LED Night Lamp with Daisy Flower Design for Kids (White & Yellow) online in India at an offer price of ₹279. MRP: ₹1499, Discount: ₹1220. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/cortina-daisyduck-led-night-lamp-with-daisy-flower-1dsMQnfT",
+      "status": "Updated 29th December, 2026",
       "source": "DealsMagnet",
       "kind": "deal",
       "platform": "Amazon",
@@ -1956,18 +2050,14 @@
       "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
       "image_kind": "logo",
       "discount_pct": 81,
-      "price": 759.0,
+      "price": 279.0,
       "history": [
         {
-          "date": "2026-12-28",
-          "price": 759.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 759.0
+          "date": "2026-12-30",
+          "price": 279.0
         }
       ],
-      "original_price": 3999.0
+      "original_price": 1499.0
     },
     {
       "id": "shop-dm-1dsLr6HE",
@@ -1988,17 +2078,21 @@
         {
           "date": "2026-12-29",
           "price": 59.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 59.0
         }
       ],
       "original_price": 299.0
     },
     {
-      "id": "shop-dm-1dsnCmAg",
-      "title": "SIMPARTE Unbreakable Plastic Kid-Friendly Serving Tray with Toothpick Holder, 4 Partitions for Tea and Snacks|Parties|Kitchen and Dining|Microwave…",
+      "id": "shop-dm-1dsPq4hV",
+      "title": "Clay Craft \"Tu Hai to I'll Be Alright Printed Raksha bandhan Mug & Rakhi Gift Set Combo",
       "category": "Shopping",
-      "description": "80% off. Buy SIMPARTE Unbreakable Plastic Kid-Friendly Serving Tray with Toothpick Holder, 4 Partitions for Tea and Snacks|Parties|Kitchen and Dining|Microwave Safe|Set of 2, Red online in…",
-      "url": "https://www.dealsmagnet.com/deal/simparte-unbreakable-plastic-kid-friendly-serving--1dsnCmAg",
-      "status": "Updated 27th December, 2026",
+      "description": "80% off. Buy Clay Craft \"Tu Hai to I'll Be Alright Printed Raksha bandhan Mug & Rakhi Gift Set Combo online in India at an offer price of ₹61. MRP: ₹299, Discount: ₹238. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/clay-craft-tu-hai-to-ill-be-alright-printed-raksha-1dsPq4hV",
+      "status": "Updated 29th December, 2026",
       "source": "DealsMagnet",
       "kind": "deal",
       "platform": "Amazon",
@@ -2006,18 +2100,37 @@
       "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
       "image_kind": "logo",
       "discount_pct": 80,
-      "price": 88.0,
+      "price": 61.0,
       "history": [
         {
-          "date": "2026-12-28",
-          "price": 88.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 88.0
+          "date": "2026-12-30",
+          "price": 61.0
         }
       ],
-      "original_price": 450.0
+      "original_price": 299.0
+    },
+    {
+      "id": "shop-dm-1dsPel2Y",
+      "title": "Scrubbly 2-in-1 Scrub Sponge – Pack of 10",
+      "category": "Shopping",
+      "description": "80% off. Buy Scrubbly 2-in-1 Scrub Sponge – Pack of 10 online in India at an offer price of ₹80. MRP: ₹399, Discount: ₹319. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/scrubbly-2-in-1-scrub-sponge-pack-of-10-1dsPel2Y",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 80,
+      "price": 80.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 80.0
+        }
+      ],
+      "original_price": 399.0
     },
     {
       "id": "shop-dm-1dszK7Op",
@@ -2038,17 +2151,21 @@
         {
           "date": "2026-12-29",
           "price": 99.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 99.0
         }
       ],
       "original_price": 499.0
     },
     {
-      "id": "shop-dm-1dsl7mAW",
-      "title": "Barbie Nurse Blonde Petite Doll (12 inches) with Scrubs Top & Pants Set, White Shoes & Stethoscope Accessory, Great Gift for Ages 3 Years Old & Up",
+      "id": "shop-dm-1dsQv2Ri",
+      "title": "TWOSOFT WOMEN SLIPPER",
       "category": "Shopping",
-      "description": "80% off. Buy Barbie Nurse Blonde Petite Doll (12 inches) with Scrubs Top & Pants Set, White Shoes & Stethoscope Accessory, Great Gift for Ages 3 Years Old & Up online in India at an offer…",
-      "url": "https://www.dealsmagnet.com/deal/barbie-nurse-blonde-petite-doll-12-inches-with-scr-1dsl7mAW",
-      "status": "Updated 27th December, 2026",
+      "description": "80% off. Buy TWOSOFT WOMEN SLIPPER online in India at an offer price of ₹99. MRP: ₹499, Discount: ₹400. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/twosoft-women-slipper-1dsQv2Ri",
+      "status": "Updated 29th December, 2026",
       "source": "DealsMagnet",
       "kind": "deal",
       "platform": "Amazon",
@@ -2056,18 +2173,60 @@
       "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
       "image_kind": "logo",
       "discount_pct": 80,
-      "price": 199.0,
+      "price": 99.0,
       "history": [
         {
-          "date": "2026-12-28",
-          "price": 199.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 199.0
+          "date": "2026-12-30",
+          "price": 99.0
         }
       ],
-      "original_price": 999.0
+      "original_price": 499.0
+    },
+    {
+      "id": "shop-dm-1dsXpd3k",
+      "title": "Frendo Metal Die-Cast Cars | 1:64 Scale Toy | Pack of 3 | Miniature Collectible Model",
+      "category": "Shopping",
+      "description": "80% off. Buy Frendo Metal Die-Cast Cars | 1:64 Scale Toy | Pack of 3 | Miniature Collectible Model online in India at an offer price of ₹137. MRP: ₹699, Discount: ₹562. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/frendo-metal-die-cast-cars-164-scale-toy-pack-of-3-1dsXpd3k",
+      "status": "Updated 30th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 80,
+      "price": 137.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 137.0
+        }
+      ],
+      "original_price": 699.0
+    },
+    {
+      "id": "shop-dm-1dsOI22h",
+      "title": "CARIBOU CBU-14 Water Tank Overflow Alarm Siren",
+      "category": "Shopping",
+      "description": "80% off. Buy CARIBOU CBU-14 Water Tank Overflow Alarm Siren online in India at an offer price of ₹159. MRP: ₹798, Discount: ₹639. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/caribou-cbu-14-water-tank-overflow-alarm-siren-1dsOI22h",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 80,
+      "price": 159.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 159.0
+        }
+      ],
+      "original_price": 798.0
     },
     {
       "id": "shop-dm-1dsxA4dp",
@@ -2092,6 +2251,10 @@
         {
           "date": "2026-12-29",
           "price": 249.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 249.0
         }
       ],
       "original_price": 1230.0
@@ -2114,6 +2277,10 @@
       "history": [
         {
           "date": "2026-12-29",
+          "price": 250.0
+        },
+        {
+          "date": "2026-12-30",
           "price": 250.0
         }
       ],
@@ -2138,6 +2305,10 @@
         {
           "date": "2026-12-29",
           "price": 593.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 593.0
         }
       ],
       "original_price": 2999.0
@@ -2160,6 +2331,10 @@
       "history": [
         {
           "date": "2026-12-29",
+          "price": 712.0
+        },
+        {
+          "date": "2026-12-30",
           "price": 712.0
         }
       ],
@@ -2188,9 +2363,36 @@
         {
           "date": "2026-12-29",
           "price": 724.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 724.0
         }
       ],
       "original_price": 3700.0
+    },
+    {
+      "id": "shop-dm-1dsOlpAO",
+      "title": "Lino Perros Womens Hand Bag",
+      "category": "Shopping",
+      "description": "80% off. Buy Lino Perros Womens Hand Bag online in India at an offer price of ₹799. MRP: ₹3995, Discount: ₹3196. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/lino-perros-womens-hand-bag-1dsOlpAO",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 80,
+      "price": 799.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 799.0
+        }
+      ],
+      "original_price": 3995.0
     },
     {
       "id": "shop-dm-1dsAvdM5",
@@ -2211,36 +2413,36 @@
         {
           "date": "2026-12-29",
           "price": 1287.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 1287.0
         }
       ],
       "original_price": 6299.0
     },
     {
-      "id": "shop-dm-1dsm3371",
-      "title": "Lee Cooper Chronograph Blue Round Dial Men's Watch - LC07254.690",
+      "id": "shop-dm-1dsN44Uf",
+      "title": "TOOBIL Wooden Blocks/Domino Game for Kids (60 pcs) (Multicolor)",
       "category": "Shopping",
-      "description": "80% off. Buy Lee Cooper Chronograph Blue Round Dial Men's Watch - LC07254.690 online in India at an offer price of ₹4189. MRP: ₹20750, Discount: ₹16561. Offer Store: Amazon.",
-      "url": "https://www.dealsmagnet.com/deal/lee-cooper-chronograph-blue-round-dial-mens-watch--1dsm3371",
-      "status": "Updated 27th December, 2026",
+      "description": "79% off. Buy TOOBIL Wooden Blocks/Domino Game for Kids (60 pcs) (Multicolor) online in India at an offer price of ₹81. MRP: ₹394, Discount: ₹313. Offer Store: Flipkart.",
+      "url": "https://www.dealsmagnet.com/deal/toobil-wooden-blocksdomino-game-for-kids-60-pcs-mu-1dsN44Uf",
+      "status": "Updated 29th December, 2026",
       "source": "DealsMagnet",
       "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "platform": "Flipkart",
+      "store": "Flipkart",
+      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
       "image_kind": "logo",
-      "discount_pct": 80,
-      "price": 4189.0,
+      "discount_pct": 79,
+      "price": 81.0,
       "history": [
         {
-          "date": "2026-12-28",
-          "price": 4189.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 4189.0
+          "date": "2026-12-30",
+          "price": 81.0
         }
       ],
-      "original_price": 20750.0
+      "original_price": 394.0
     },
     {
       "id": "shop-dm-1dsAHil5",
@@ -2260,6 +2462,10 @@
       "history": [
         {
           "date": "2026-12-29",
+          "price": 122.0
+        },
+        {
+          "date": "2026-12-30",
           "price": 122.0
         }
       ],
@@ -2288,86 +2494,82 @@
         {
           "date": "2026-12-29",
           "price": 148.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 148.0
         }
       ],
       "original_price": 699.0
     },
     {
-      "id": "shop-dm-1dsmra8s",
-      "title": "PETER ENGLAND Analog Watch - For Men PE000047C",
+      "id": "shop-dm-1dsY0baj",
+      "title": "Nike Unisex Musk + Rose Deodorant Spray For Woman- Pack Of 2 (200Ml Each)",
       "category": "Shopping",
-      "description": "79% off. Buy PETER ENGLAND Analog Watch - For Men PE000047C online in India at an offer price of ₹439. MRP: ₹2115, Discount: ₹1676. Offer Store: Flipkart.",
-      "url": "https://www.dealsmagnet.com/deal/peter-england-analog-watch-for-men-pe000047c-1dsmra8s",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Flipkart",
-      "store": "Flipkart",
-      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 79,
-      "price": 439.0,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "price": 439.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 439.0
-        }
-      ],
-      "original_price": 2115.0
-    },
-    {
-      "id": "shop-dm-1dsmR40h",
-      "title": "LUKZER Modern Computer Desk with Bookshelf Study Table (ST-004) Engineered Wood Study Table",
-      "category": "Shopping",
-      "description": "79% off. Buy LUKZER Modern Computer Desk with Bookshelf Study Table (ST-004) Engineered Wood Study Table online in India at an offer price of ₹1687. MRP: ₹7999, Discount: ₹6312. Offer…",
-      "url": "https://www.dealsmagnet.com/deal/lukzer-modern-computer-desk-with-bookshelf-study-t-1dsmR40h",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Flipkart",
-      "store": "Flipkart",
-      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 79,
-      "price": 1687.0,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "price": 1687.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 1687.0
-        }
-      ],
-      "original_price": 7999.0
-    },
-    {
-      "id": "shop-dm-1dsm62F6",
-      "title": "Nourish Mantra’s Masoom Pink Lipstick (3.5ml)/ Creamy Matte Liquid Lipstick with SPF/Water Proof/Smudge Proof/Transfer Proof/Long Lasting/Suits All…",
-      "category": "Shopping",
-      "description": "78% off. Buy Nourish Mantra’s Masoom Pink Lipstick (3.5ml)/ Creamy Matte Liquid Lipstick with SPF/Water Proof/Smudge Proof/Transfer Proof/Long Lasting/Suits All Skin Tones online in India…",
-      "url": "https://www.dealsmagnet.com/deal/nourish-mantras-masoom-pink-lipstick-3-5ml-creamy--1dsm62F6",
-      "status": "Updated 27th December, 2026",
+      "description": "79% off. Buy Nike Unisex Musk + Rose Deodorant Spray For Woman- Pack Of 2 (200Ml Each) online in India at an offer price of ₹164. MRP: ₹798, Discount: ₹634. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/nike-unisex-musk-rose-deodorant-spray-for-woman-pa-1dsY0baj",
+      "status": "Updated 30th December, 2026",
       "source": "DealsMagnet",
       "kind": "deal",
       "platform": "Amazon",
       "store": "Amazon",
       "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
       "image_kind": "logo",
-      "discount_pct": 78,
-      "price": 97.0,
+      "discount_pct": 79,
+      "price": 164.0,
       "history": [
         {
-          "date": "2026-12-29",
-          "price": 97.0
+          "date": "2026-12-30",
+          "price": 164.0
         }
       ],
-      "original_price": 449.0
+      "original_price": 798.0
+    },
+    {
+      "id": "shop-dm-1dsNX2su",
+      "title": "Ambrane 3M High Speed HDMI Cable Supports 3D, 4K, ARC & CEC Extension, Gold Plated Connectors, Compatible with HDMI-Enabled TV, Set Top Box…",
+      "category": "Shopping",
+      "description": "79% off. Buy Ambrane 3M High Speed HDMI Cable Supports 3D, 4K, ARC & CEC Extension, Gold Plated Connectors, Compatible with HDMI-Enabled TV, Set Top Box, Blu-ray, Gaming Consoles…",
+      "url": "https://www.dealsmagnet.com/deal/ambrane-3m-high-speed-hdmi-cable-supports-3d-4k-ar-1dsNX2su",
+      "status": "Updated 29th…",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 79,
+      "price": 299.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 299.0
+        }
+      ],
+      "original_price": 1399.0
+    },
+    {
+      "id": "shop-dm-1dsQ8fjc",
+      "title": "Amazon Brand - Solimo Premium Faux Leather Muddha Bean Bag Filled",
+      "category": "Shopping",
+      "description": "79% off. Buy Amazon Brand - Solimo Premium Faux Leather Muddha Bean Bag Filled online in India at an offer price of ₹1269. MRP: ₹6000, Discount: ₹4731. Offer Store: Amazon.",
+      "url": "https://www.dealsmagnet.com/deal/amazon-brand-solimo-premium-faux-leather-muddha-be-1dsQ8fjc",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Amazon",
+      "store": "Amazon",
+      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 79,
+      "price": 1269.0,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 1269.0
+        }
+      ],
+      "original_price": 6000.0
     },
     {
       "id": "shop-dm-1dszmmaX",
@@ -2388,243 +2590,36 @@
         {
           "date": "2026-12-29",
           "price": 99.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 99.0
         }
       ],
       "original_price": 444.0
     },
     {
-      "id": "shop-dm-1dsCN2W2",
-      "title": "Amazon Basics 3in1 USB Type C",
+      "id": "shop-dm-1dsOacxc",
+      "title": "Gajraj Unisex Kids Woollen Monkey Cap",
       "category": "Shopping",
-      "description": "78% off. Buy Amazon Basics 3in1 USB Type C online in India at an offer price of ₹519. MRP: ₹2399, Discount: ₹1880. Offer Store: Amazon.",
-      "url": "https://www.dealsmagnet.com/deal/amazon-basics-3in1-usb-type-c-1dsCN2W2",
-      "status": "Updated 28th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 78,
-      "price": 519.0,
-      "history": [
-        {
-          "date": "2026-12-29",
-          "price": 519.0
-        }
-      ],
-      "original_price": 2399.0
-    },
-    {
-      "id": "shop-dm-1dsruGw0",
-      "title": "Provogue FLEX 15.6'' Laptop Backpack for Men & Women | 30L",
-      "category": "Shopping",
-      "description": "78% off. Buy Provogue FLEX 15.6'' Laptop Backpack for Men & Women | 30L online in India at an offer price of ₹732. MRP: ₹3329, Discount: ₹2597. Offer Store: Amazon.",
-      "url": "https://www.dealsmagnet.com/deal/provogue-flex-15-6-laptop-backpack-for-men-women-3-1dsruGw0",
-      "status": "Updated 28th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 78,
-      "price": 732.0,
-      "history": [
-        {
-          "date": "2026-12-29",
-          "price": 732.0
-        }
-      ],
-      "original_price": 3329.0
-    },
-    {
-      "id": "shop-dm-1dsCLa0Y",
-      "title": "Premium Mobile Holder for Scooty/Motorcycle | Universal Water-Resistant Phone Pouch | Black | SIA11",
-      "category": "Shopping",
-      "description": "77% off. Buy Premium Mobile Holder for Scooty/Motorcycle | Universal Water-Resistant Phone Pouch | Black | SIA11 online in India at an offer price of ₹116. MRP: ₹499, Discount: ₹383. Offer…",
-      "url": "https://www.dealsmagnet.com/deal/premium-mobile-holder-for-scootymotorcycle-univers-1dsCLa0Y",
-      "status": "Updated 28th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 77,
-      "price": 116.0,
-      "history": [
-        {
-          "date": "2026-12-29",
-          "price": 116.0
-        }
-      ],
-      "original_price": 499.0
-    },
-    {
-      "id": "shop-dm-1dsnIUA0",
-      "title": "Parachute Advansed Dandruff Protection Protein Shampoo with Coconut Milk - 650 ml",
-      "category": "Shopping",
-      "description": "77% off. Buy Parachute Advansed Dandruff Protection Protein Shampoo with Coconut Milk - 650 ml online in India at an offer price of ₹204. MRP: ₹890, Discount: ₹686. Offer Store: Myntra.",
-      "url": "https://www.dealsmagnet.com/deal/parachute-advansed-dandruff-protection-protein-sha-1dsnIUA0",
-      "status": "Updated 27th December, 2026",
+      "description": "70% off. Buy Gajraj Unisex Kids Woollen Monkey Cap online in India at an offer price of ₹297. MRP: ₹999, Discount: ₹702. Offer Store: Myntra.",
+      "url": "https://www.dealsmagnet.com/deal/gajraj-unisex-kids-woollen-monkey-cap-1dsOacxc",
+      "status": "Updated 29th December, 2026",
       "source": "DealsMagnet",
       "kind": "deal",
       "platform": "Myntra",
       "store": "Myntra",
       "image": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
       "image_kind": "logo",
-      "discount_pct": 77,
-      "price": 204.0,
+      "discount_pct": 70,
+      "price": 297.0,
       "history": [
         {
-          "date": "2026-12-28",
-          "price": 204.0
-        },
-        {
-          "date": "2026-12-29",
-          "price": 204.0
-        }
-      ],
-      "original_price": 890.0
-    },
-    {
-      "id": "shop-dm-1dsxHd1p",
-      "title": "Flipkart SmartBuy Pure Iron Tawa | Pre-Seasoned | 4-Rivet Handle | Roti Chapati Paratha Tawa 25.5 cm diameter (Iron)",
-      "category": "Shopping",
-      "description": "77% off. Buy Flipkart SmartBuy Pure Iron Tawa | Pre-Seasoned | 4-Rivet Handle | Roti Chapati Paratha Tawa 25.5 cm diameter (Iron) online in India at an offer price of ₹227. MRP: ₹999…",
-      "url": "https://www.dealsmagnet.com/deal/flipkart-smartbuy-pure-iron-tawa-pre-seasoned-4-ri-1dsxHd1p",
-      "status": "Updated 28th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Flipkart",
-      "store": "Flipkart",
-      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 77,
-      "price": 227.0,
-      "history": [
-        {
-          "date": "2026-12-29",
-          "price": 227.0
+          "date": "2026-12-30",
+          "price": 297.0
         }
       ],
       "original_price": 999.0
-    },
-    {
-      "id": "shop-dm-1dsJC4gv",
-      "title": "Amazon Basics OTG Card Reader and Hub with Type-C, USB & Micro Ports (Grey)",
-      "category": "Shopping",
-      "description": "77% off. Buy Amazon Basics OTG Card Reader and Hub with Type-C, USB & Micro Ports (Grey) online in India at an offer price of ₹301. MRP: ₹1290, Discount: ₹989. Offer Store: Amazon.",
-      "url": "https://www.dealsmagnet.com/deal/amazon-basics-otg-card-reader-and-hub-with-type-c--1dsJC4gv",
-      "status": "Updated 29th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 77,
-      "price": 301.0,
-      "history": [
-        {
-          "date": "2026-12-29",
-          "price": 301.0
-        }
-      ],
-      "original_price": 1290.0
-    },
-    {
-      "id": "shop-dm-1dsj8gha",
-      "title": "Lee Cooper Multifunction Blue Square Dial Men's Watch - LC08013.390",
-      "category": "Shopping",
-      "description": "77% off. Buy Lee Cooper Multifunction Blue Square Dial Men's Watch - LC08013.390 online in India at an offer price of ₹4978. MRP: ₹21450, Discount: ₹16472. Offer Store: Amazon.",
-      "url": "https://www.dealsmagnet.com/deal/lee-cooper-multifunction-blue-square-dial-mens-wat-1dsj8gha",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 77,
-      "price": 4978.0,
-      "history": [
-        {
-          "date": "2026-12-29",
-          "price": 4978.0
-        }
-      ],
-      "original_price": 21450.0
-    },
-    {
-      "id": "shop-dm-1dsit29U",
-      "title": "URBAN KRAFT 1100 ml Greek Yogurt & Hung Curd Maker - Fine Mesh Strainer with Lid",
-      "category": "Shopping",
-      "description": "76% off. Buy URBAN KRAFT 1100 ml Greek Yogurt & Hung Curd Maker - Fine Mesh Strainer with Lid online in India at an offer price of ₹264. MRP: ₹1099, Discount: ₹835. Offer Store: Amazon.",
-      "url": "https://www.dealsmagnet.com/deal/urban-kraft-1100-ml-greek-yogurt-amp-hung-curd-mak-1dsit29U",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 76,
-      "price": 264.0,
-      "history": [
-        {
-          "date": "2026-12-29",
-          "price": 264.0
-        }
-      ],
-      "original_price": 1099.0
-    },
-    {
-      "id": "shop-dm-1dsl8bkk",
-      "title": "TOMLIX Heavy Duty Laundry Iron with Ergonomic Handle & Durable Soleplate 600 W Dry Iron (Black)",
-      "category": "Shopping",
-      "description": "76% off. Buy TOMLIX Heavy Duty Laundry Iron with Ergonomic Handle & Durable Soleplate 600 W Dry Iron (Black) online in India at an offer price of ₹722. MRP: ₹2999, Discount: ₹2277. Offer…",
-      "url": "https://www.dealsmagnet.com/deal/tomlix-heavy-duty-laundry-iron-with-ergonomic-hand-1dsl8bkk",
-      "status": "Updated 27th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Flipkart",
-      "store": "Flipkart",
-      "image": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 76,
-      "price": 722.0,
-      "history": [
-        {
-          "date": "2026-12-29",
-          "price": 722.0
-        }
-      ],
-      "original_price": 2999.0
-    },
-    {
-      "id": "shop-dm-1dsxN4Bm",
-      "title": "Ajooba Synthetic Distemper Wall Paint | Smooth Finish | High Coverage | Interior Wall Paint | Easy Application",
-      "category": "Shopping",
-      "description": "75% off. Buy Ajooba Synthetic Distemper Wall Paint | Smooth Finish | High Coverage | Interior Wall Paint | Easy Application online in India at an offer price of ₹136. MRP: ₹550, Discount…",
-      "url": "https://www.dealsmagnet.com/deal/ajooba-synthetic-distemper-wall-paint-smooth-finis-1dsxN4Bm",
-      "status": "Updated 28th December, 2026",
-      "source": "DealsMagnet",
-      "kind": "deal",
-      "platform": "Amazon",
-      "store": "Amazon",
-      "image": "https://www.google.com/s2/favicons?domain=amazon.in&sz=128",
-      "image_kind": "logo",
-      "discount_pct": 75,
-      "price": 136.0,
-      "history": [
-        {
-          "date": "2026-12-29",
-          "price": 136.0
-        }
-      ],
-      "original_price": 550.0
     },
     {
       "id": "shop-dm-1dsB34yW",
@@ -2645,9 +2640,45 @@
         {
           "date": "2026-12-29",
           "price": 96.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 96.0
         }
       ],
       "original_price": 300.0
+    },
+    {
+      "id": "shop-dm-1dsQgoj3",
+      "title": "Myntra : Up to 89% OFF - Red Tape Backpacks | Starts At Rs.479/-",
+      "category": "Shopping",
+      "description": "Know more about Myntra : Up to 89% OFF - Red Tape Backpacks | Starts At Rs.479/- online at Dealsmagnet.",
+      "url": "https://www.dealsmagnet.com/deal/myntra-up-to-89-off-red-tape-backpacks-1dsQgoj3",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Myntra",
+      "store": "Myntra",
+      "image": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 89,
+      "price_label": "Up to 89% OFF"
+    },
+    {
+      "id": "shop-dm-1dsQear0",
+      "title": "MYNTRA : Matin Life Wallets upto 88% OFF | Starting Rs.186",
+      "category": "Shopping",
+      "description": "Know more about MYNTRA : Matin Life Wallets upto 88% OFF | Starting Rs.186 online at Dealsmagnet.",
+      "url": "https://www.dealsmagnet.com/deal/myntra-matin-life-wallets-upyo-88-off-starting-rs--1dsQear0",
+      "status": "Updated 29th December, 2026",
+      "source": "DealsMagnet",
+      "kind": "deal",
+      "platform": "Myntra",
+      "store": "Myntra",
+      "image": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
+      "image_kind": "logo",
+      "discount_pct": 88,
+      "price_label": "Up to 88% OFF"
     }
   ]
 }
